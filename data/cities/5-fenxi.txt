@@ -1,0 +1,103 @@
+@calc
+exha|穷竭法|Method of exhaustion|-370|欧多克索斯|希|prop0,irra|用越来越多边的多边形去逼近圆，再用反证法说明差距可以小到任意程度。没有极限二字，却有极限之实。||M
+quad0|抛物线求积|Quadrature of the Parabola|-250|阿基米德|希|exha,elem|抛物线弓形的面积是内接三角形的 4/3。他算出了第一个无穷级数。|1+\tfrac14+\tfrac1{16}+\cdots=\tfrac43|
+cava|祖暅原理|Cavalieri's principle|504|祖暅、卡瓦列里|中|liuh,zuch|“幂势既同，则积不容异。”等高处截面积都相等，体积就相等。卡瓦列里 1635 年重新提出。||
+madh|马德哈瓦级数|Madhava series|1400|马德哈瓦|印|trig,exha|印度喀拉拉学派写出正弦、余弦、反正切的无穷级数，比牛顿、莱布尼茨早两百多年。|\tfrac\pi4=1-\tfrac13+\tfrac15-\tfrac17+\cdots|
+ftca|微积分基本定理|Fundamental theorem of calculus|1684|牛顿、莱布尼茨|德|anag,cava,quad0|求切线和求面积互为逆运算。牛顿先想到，莱布尼茨先发表，两国学者吵了一百年。|\int_a^bf'(x)\,dx=f(b)-f(a)|
+tayl|泰勒定理|Taylor's theorem|1715|泰勒|英|ftca,madh,bino|光滑函数在一点附近，可以用多项式任意逼近。|f(x)=\sum\frac{f^{(n)}(a)}{n!}(x-a)^n|
+base|巴塞尔问题|Basel problem|1650>1734|门戈利 > 欧拉|俄|tayl|平方数的倒数加起来是多少？难倒了伯努利一家，二十多岁的欧拉一举成名。圆周率出现得莫名其妙。|\sum_{n\ge1}\frac1{n^2}=\frac{\pi^2}6|
+gamm|伽马函数|Gamma function|1729|欧拉|俄|ftca|把阶乘推广到分数：½ 的阶乘是 √π/2。|\Gamma(s)=\int_0^\infty t^{s-1}e^{-t}dt|C
+stir|斯特林公式|Stirling's theorem|1730|棣莫弗、斯特林|英|gamm,logs|阶乘有多大？圆周率和 e 同时出现。|n!\sim\sqrt{2\pi n}\left(\tfrac ne\right)^n|
+brac|最速降线|Brachistochrone curve|1696|约翰·伯努利|瑞|ftca|小球沿什么曲线滑下最快？牛顿下班后解了一夜，匿名寄出。伯努利说：我从爪印认出了狮子。||
+eulf|欧拉公式|Euler's formula|1748|欧拉|德|tayl,imag,trig,logs|指数函数和三角函数是同一个东西。|e^{i\pi}+1=0|
+eula0|变分法|Euler–Lagrange equation|1755|欧拉、拉格朗日|德|brac|十九岁的拉格朗日写信给欧拉，用一个 δ 记号解决了“最优曲线”的一般问题。|\frac{\partial L}{\partial y}-\frac{d}{dx}\frac{\partial L}{\partial y'}=0|M
+ivtx|介值定理|Intermediate value theorem|1817|波尔查诺|捷|ftca|连续函数从负变正，中间必定经过零。第一次有人觉得这也需要证明。||
+limi|极限的严格定义|Limit of a function|1821|柯西、魏尔斯特拉斯|法|ftca,ivtx|“要多近有多近”终于说清楚了。微积分用了一百五十年，这时才有了地基。|\forall\varepsilon\,\exists\delta:\ |x-a|<\delta\Rightarrow|f(x)-L|<\varepsilon|C
+mvtx|中值定理|Mean value theorem|1823|拉格朗日、柯西|法|limi|平均时速 60 公里，途中必有一刻恰好是 60 公里。|f(b)-f(a)=f'(c)(b-a)|
+diff0|雅可比变换与多元微积分|Change of variables theorem|1841|雅可比|德|dede,ftca|换坐标时，体积放大多少倍，由一个行列式给出。||
+stok|斯托克斯定理|Stokes's theorem|1850|格林、高斯、奥斯特罗格拉茨基、汤姆森、斯托克斯|英|ftca,diff0|边界上的总量，等于内部变化的总量。牛顿–莱布尼茨公式的高维版本，最早印在一张剑桥考卷上。|\int_M d\omega=\int_{\partial M}\omega|
+rint|黎曼积分|Riemann integral|1854|黎曼|德|limi,four|说清了什么样的函数可以求面积。||C
+bolz|波尔查诺–魏尔斯特拉斯定理|Bolzano–Weierstrass theorem|1860|波尔查诺、魏尔斯特拉斯|德|limi|有界的无穷数列，总有一部分会聚到某一点。||
+real|实数的构造|Dedekind cut|1872|戴德金、康托尔|德|limi,prop0,bolz|实数到底是什么？戴德金在有理数上切一刀，刀口就是一个实数。||C
+impl|隐函数定理|Implicit function theorem|1878|柯西、迪尼|意|limi,diff0|什么时候能从方程里把 y 解出来？看导数是不是零。||
+extd|外微分|Differential form|1899|É.嘉当|法|stok,line|让微积分不依赖坐标。d 作用两次等于零。|d^2=0|C
+@rea
+weif|处处不可微的连续函数|Weierstrass function|1872|魏尔斯特拉斯|德|limi,four|一条连续的曲线，处处都是尖角。埃尔米特说：我惊恐地避开这种可悲的祸害。|\sum a^n\cos(b^n\pi x)|
+hold|赫尔德不等式|Hölder's inequality|1889|赫尔德、柯西、施瓦茨|德|rint|分析里用得最多的不等式。|\int|fg|\le\|f\|_p\|g\|_q|
+lebm|勒贝格测度与积分|Lebesgue measure|1902|勒贝格|法|rint,hebo,unco|数钱时不按拿到的顺序加，而是先按面额分堆。积分从此好用得多。||C
+vita|维塔利不可测集|Vitali set|1905|维塔利|意|lebm,acho|有的集合没有长度可言。造它非用选择公理不可。||ac
+fubi|富比尼定理|Fubini's theorem|1907|富比尼|意|lebm|重积分先算哪边都一样，只要绝对值可积。|\iint f=\int\!\Bigl(\int f\,dx\Bigr)dy|
+domi|控制收敛定理|Dominated convergence theorem|1908|勒贝格|法|lebm|极限和积分什么时候能换次序？有一个可积的盖子压着就行。||
+lebd|勒贝格微分定理|Lebesgue differentiation theorem|1910|勒贝格|法|lebm,ftca|微积分基本定理对几乎每一点都成立，哪怕函数很不像样。||
+egor|叶戈罗夫定理|Egorov's theorem|1911|叶戈罗夫|俄|lebm|逐点收敛，差不多就是一致收敛。||
+cara|卡拉泰奥多里扩张定理|Carathéodory's extension theorem|1914|卡拉泰奥多里|德|lebm|先给简单的集合规定大小，就能自动推广到复杂的集合。概率论的地基就是它。||
+haud|豪斯多夫维数|Hausdorff dimension|1918|豪斯多夫|德|cset,cara|维数可以是分数。康托尔集是 0.63 维，雪花曲线是 1.26 维。|\dim=\frac{\ln2}{\ln3}|C
+besi|贝西科维奇集|Kakeya set|1919|挂谷宗一、贝西科维奇|俄|lebm,haud|一根针在里面能转遍所有方向的图形，面积可以任意小。||
+rade|拉德马赫定理|Rademacher's theorem|1919|拉德马赫|德|lebd|不太陡的函数，几乎处处可微。||
+radn|拉东–尼科迪姆定理|Radon–Nikodym theorem|1930|拉东、尼科迪姆|波|cara,lebd|两种量大小的方式之间，有一个“密度”来换算。条件概率靠它定义。|\nu(A)=\int_A\frac{d\nu}{d\mu}\,d\mu|
+kasu|希尔伯特第十三问题|Kolmogorov–Arnold representation theorem|1900>1957|希尔伯特 > 柯尔莫哥洛夫、阿诺德|俄|pean0,stwe|任何多元连续函数，都能用一元函数和加法拼出来。希尔伯特猜反了。||
+gmtx|几何测度论|Geometric measure theory|1960|费德雷尔、弗莱明|美|plat0,haud,rade,extd|给有尖角、有自交的曲面也定义面积和边界，肥皂膜问题才算彻底解决。||C
+frac|分形|Fractal|1975|芒德布罗|美|haud,weif|英国海岸线有多长？尺子越短，海岸线越长。云、山、树都不是光滑的。本图的海岸也是。||C
+@com
+caui|柯西积分定理|Cauchy's integral theorem|1825|柯西|法|imag,ftca|复平面上沿闭合曲线积分，只要里面没有坏点，结果就是零。|\oint f(z)\,dz=0|
+resi|留数定理|Residue theorem|1826|柯西|法|caui|只看几个坏点，就能算出整个积分。实数的难题绕到复平面上，忽然变简单。|\oint f\,dz=2\pi i\sum\operatorname{Res}|M
+ellf|椭圆函数|Elliptic function|1827|阿贝尔、雅可比|北|caui,ftca|把椭圆弧长的积分反过来看，得到有两个周期的函数。二十五岁的阿贝尔和雅可比赛跑。|\wp(z+\omega_1)=\wp(z+\omega_2)=\wp(z)|C
+lio0|刘维尔定理（复分析）|Liouville's theorem (complex analysis)|1847|刘维尔|法|caui|处处光滑又有界的复函数，只能是常数。代数基本定理由此两行证完。||
+rsur|黎曼曲面|Riemann surface|1851|黎曼|德|caui,ellf|多值函数别扭，是因为把它画错了地方。换到一张多层的曲面上，它就单值了。||C
+weie|魏尔斯特拉斯分解定理|Weierstrass factorization theorem|1876|魏尔斯特拉斯|德|lio0,eulf|整函数和多项式一样，也能按零点来分解。||
+pica|皮卡定理|Picard theorem|1879|皮卡|法|lio0,ellf|不是常数的整函数，最多漏掉一个值。||
+rmap|黎曼映射定理|Riemann mapping theorem|1851>1912|黎曼 > 奥斯古德、克贝、卡拉泰奥多里|德|rsur,diri,bolz|任何没有洞的平面区域，都能保角地变成一个圆盘。黎曼的证明有漏洞，补了六十年。||
+hart|哈托格斯定理|Hartogs's extension theorem|1906|哈托格斯|德|caui|两个以上的复变量时，孤立的坏点不存在。多复变是另一个世界。||
+unif|单值化定理|Uniformization theorem|1883>1907|克莱因、庞加莱 > 克贝、庞加莱|德|rsur,hype,rmap|所有黎曼曲面，追到底只有三种几何：球面、平面、双曲平面。||
+koeb|克贝圆域猜想|Koebe's circle domain conjecture|1908>~2026|克贝 > OpenAI 模型|机|rmap,unif|任意平面区域，都能保角地变成边界全是圆的区域吗？可数个洞的情形 1993 年证明，2026 年的手稿称全部成立。||
+bieb|比伯巴赫猜想|De Branges's theorem|1916>1984|比伯巴赫 > 德布朗斯|美|rmap,weie|单叶函数的第 n 个系数不超过 n。六十多岁的德布朗斯先讲给列宁格勒的数学家听，才有人信。|\lvert a_n\rvert\le n|
+neva|奈望林纳理论|Nevanlinna theory|1925|奈望林纳|北|pica|皮卡定理的精确版本：每个值大致取多少次。它和 abc 猜想之间有一本神秘的词典。||
+teic|泰希米勒空间|Teichmüller space|1939|泰希米勒、阿尔福斯|德|rsur,unif|把曲面的所有形状收集成一个空间。||C
+circp|圆填充定理|Circle packing theorem|1936|克贝、安德烈耶夫、瑟斯顿|德|rmap,kura|任何平面地图，都能换成一堆互相相切的圆，谁和谁相邻保持不变。||
+oka0|冈洁理论与莱维问题|Levi problem|1911>1942|莱维 > 冈洁|日|hart|什么样的区域是函数真正的“老家”？冈洁长年在和歌山的山村里独自研究，层的概念从这里萌芽。||
+coro|日冕问题|Corona theorem|1941>1962|角谷静夫 > 卡尔松|北|neva,gelf|单位圆盘在它的“极大理想空间”里是稠密的，外面没有日冕。||
+@har
+four|傅里叶级数|Fourier series|1822|傅里叶|法|eulf,wave,ftca|任何声音都是纯音的叠加。为研究热传导而写，拉格朗日当面反对。|f(x)=\sum c_ne^{inx}|M
+diri0|狄利克雷收敛定理|Dirichlet–Jordan test|1829|狄利克雷|德|four,limi|傅里叶级数到底收不收敛？第一个严格的回答，“函数”的现代定义也由此而来。||
+planc|普朗歇尔定理|Plancherel theorem|1910|普朗歇尔|瑞|four,rifi|信号的能量，在时间里算和在频率里算是一样的。|\|f\|_2=\|\hat f\|_2|
+unce|不确定性原理|Uncertainty principle|1927|海森堡、外尔|德|planc|函数和它的频谱，不能同时集中在一小块。这是数学，不只是物理。|\sigma_x\sigma_\xi\ge\tfrac1{4\pi}|
+hlma|哈代–利特尔伍德极大定理|Hardy–Littlewood maximal theorem|1930|哈代、利特尔伍德|英|lebd,hold|哈代说这个问题用板球的击球率来想最清楚。||
+wien|维纳陶伯型定理|Wiener's Tauberian theorem|1932|维纳|美|four,pntx|由平均值反推原来的极限。素数定理是它的推论。||
+pont|庞特里亚金对偶|Pontryagin duality|1934|庞特里亚金|俄|four,haar|每个交换群都有一个“频率群”，对偶两次回到自己。作者十四岁起双目失明。|\hat{\hat G}\cong G|
+czsi|考尔德伦–齐格蒙德理论|Singular integral operators|1952|考尔德伦、齐格蒙德|美|hlma,four|积分核在一点爆炸，正负相消之后仍然可控。现代偏微分方程的基本工具。||M
+carl|卢津猜想|Carleson's theorem|1915>1966|卢津 > 卡尔松|北|four,hlma,egor|平方可积函数的傅里叶级数几乎处处收敛。卡尔松原本想找反例，找着找着证明了它。||
+bmox|H¹ 与 BMO 的对偶|Bounded mean oscillation|1971|C.费弗曼|美|czsi,riez|两个看上去无关的函数空间，互为对偶。他当时二十二岁。||
+rest|限制猜想|Restriction conjecture|1967>|施坦||four,czsi,besi|频率集中在球面上的波，能不能在空间某处扎堆？二维已知，高维未决。2026 年有 AI 手稿声称取得进展。||
+kake|三维挂谷猜想|Kakeya conjecture|1971>2025|戴维斯等 > 王虹、扎尔|美|besi,haud,deco,fina|能装下所有方向的针的集合，维数必须是满的。调和分析好几层大厦都立在它上面。王虹因相关工作获 2026 年菲尔兹奖。||
+kak4|四维及更高维挂谷猜想|Kakeya conjecture in four dimensions|1971>~2026|戴维斯等 > OpenAI 模型|机|kake|三维解决之后，四维呢？OpenAI 2026 年 9 月的手稿声称证明了四维。||
+falc|法尔科纳距离猜想|Falconer's conjecture|1985>~2026|法尔科纳 > OpenAI 模型|机|haud,rest,dism|集合足够“胖”，两点之间的距离就会占到一段正的长度。2026 年 9 月的手稿称一切维数都成立，附有 Lean 证明。||M~
+wavl|小波|Wavelet|1988|梅耶尔、多贝西、马拉|美|four,czsi,unce|会消失的波：既知道频率，也知道何时出现。指纹库、JPEG 2000、引力波探测都用它。||M
+deco|解耦定理|Decoupling|2014|布尔甘、德米特|美|hlma,czsi|把不同频率的波拆开来估计，几乎不损失什么。它顺手解决了数论里八十年的老问题。||
+fina|有限域挂谷猜想|Finite field Kakeya|1999>2008|T.沃尔夫 > 德维尔|以|besi,bezo|多项式方法只用两页就解决了。做调和分析的人大吃一惊，开始改用代数。||
+mizo|溝畑–竹内猜想|Mizohata–Takeuchi conjecture|1985>!2025|溝畑茂、竹内 > 汉娜·开罗|美|rest,czsi|关于波怎样聚集的猜想，被一位十七岁的学生用反例推翻。||
+@fun
+frei|弗雷德霍姆理论|Fredholm theory|1903|弗雷德霍姆|北|dede,limi,prax|把积分方程当成无穷阶的线性方程组来解。||
+hils|希尔伯特空间|Hilbert space|1906|希尔伯特、冯·诺依曼|德|frei,line,four|无穷维的欧氏空间，有长度，也有直角。量子力学就住在里面。|\langle x,y\rangle|C
+rifi|里斯–费舍尔定理|Riesz–Fischer theorem|1907|里斯、费舍尔|匈|hils,lebm|平方可积的函数，和平方可和的数列，是同一个空间。海森堡和薛定谔的理论因此等价。|L^2\cong\ell^2|
+riez|里斯表示定理|Riesz representation theorem|1909|里斯|匈|rifi,lebm|每个线性泛函都是一次积分，或者一次内积。||
+bana|巴拿赫空间|Banach space|1922|巴拿赫|波|hils,metr,line|有长度的完备线性空间。利沃夫的数学家在“苏格兰咖啡馆”的大理石桌上写问题，奖品从啤酒到活鹅。||C
+bafp|压缩映射原理|Banach fixed-point theorem|1922|巴拿赫|波|metr|地图掉在它所画的国土上，恰有一点压在自己所指的地方。迭代法为什么收敛，靠的是它。||
+hahb|哈恩–巴拿赫定理|Hahn–Banach theorem|1927|哈恩、巴拿赫|奥|bana,well|小空间上的线性泛函，总能不加长地延拓到大空间。||ac
+unib|一致有界原理|Banach–Steinhaus theorem|1927|巴拿赫、斯坦因豪斯|波|bana,bair|在每一点都有界，整体就一致有界。||ac
+opem|开映射定理|Open mapping theorem (functional analysis)|1929|巴拿赫、绍德尔|波|bana,bair|巴拿赫空间之间的可逆连续线性映射，逆也自动连续。||ac
+spth|谱定理|Spectral theorem (functional analysis)|1929|希尔伯特、冯·诺依曼|德|prax,hils|无穷维的主轴定理。原子的能级，就是算子的谱。|A=\int\lambda\,dE_\lambda|
+scha0|绍德尔不动点定理|Schauder fixed-point theorem|1930|绍德尔|波|brou,bana|布劳威尔定理的无穷维版本，非线性方程解的存在常靠它。||
+vonn|冯·诺依曼代数|Von Neumann algebra|1936|冯·诺依曼、默里|美|spth,artw|算子组成的代数。其中一类的维数可以是任意实数，叫作“连续几何”。|M=M''|C
+stwe|斯通–魏尔斯特拉斯定理|Stone–Weierstrass theorem|1937|魏尔斯特拉斯、斯通|美|hebo,haus,tayl|连续函数都能用多项式一致逼近，不必光滑。||
+alog|巴拿赫–阿劳格鲁定理|Banach–Alaoglu theorem|1940|阿劳格鲁|美|hahb,tych|换一种更弱的“近”，无穷维的单位球也能是紧的。||ac
+krei|克赖因–米尔曼定理|Krein–Milman theorem|1940|克赖因、米尔曼|俄|hahb,alog|紧的凸集由它的顶点撑起来。||ac
+gelf|盖尔范德–奈马克定理|Gelfand–Naimark theorem|1943|盖尔范德、奈马克|俄|spth,krul,stor|交换的 C*-代数就是一个空间上的函数。那么不交换的，就是“非交换的空间”。|A\cong C_0(X)|
+dist|分布（广义函数）|Distribution (mathematics)|1950|施瓦茨|法|hahb,sobo,planc|狄拉克的 δ 函数终于合法了：任何函数，不管多坏，都可以求导。|\langle\delta,\varphi\rangle=\varphi(0)|C
+enfl|基问题|Approximation property|1936>!1973|马祖尔、巴拿赫 > 恩弗洛|北|bana,hils|每个巴拿赫空间都有基吗？没有。马祖尔当年许诺的奖品是一只活鹅，恩弗洛真的领到了。||
+freg0|自由群因子同构问题|Free group factors|1943>~2026|默里、冯·诺依曼 > OpenAI 模型|机|vonn,frep|两个生成元和三个生成元的自由群，造出的算子代数一样吗？2026 年 9 月的手稿称：全都一样。||
+kads|卡迪森–辛格问题|Kadison–Singer problem|1959>2013|卡迪森、辛格 > 马库斯、斯皮尔曼、斯里瓦斯塔瓦|美|vonn,expa|量子力学里的一个问题，被三位计算机科学家用多项式的根解决。||
+cemb|孔涅嵌入问题|Connes embedding problem|1976>!2020|孔涅 > 季铮锋、纳塔拉詹、维迪克、赖特、袁|美|vonn,mips,bell|无穷的量子系统都能用有限的来逼近吗？计算复杂性理论给出了否定答案。||
+conn|非交换几何|Noncommutative geometry|1985|孔涅|法|gelf,indx,vonn|没有点的几何：坐标彼此不交换，照样能做微积分。||C
+frep|自由概率|Free probability|1985|沃伊库列斯库|美|vonn,clti|把“独立”换成“自由”，中心极限定理的钟形曲线就变成了半圆。大随机矩阵恰好服从它。||C
+baum|鲍姆–孔涅猜想|Baum–Connes conjecture|1982>~2026|鲍姆、孔涅 > OpenAI 模型|机|conn,topk,novi|群的几何和它的算子代数，算出来的 K 理论应该一样。2026 年 9 月的手稿称给出了无挠群的反例。||
+insp|不变子空间问题|Invariant subspace problem|1950>~2026|冯·诺依曼等 > Claude|机|hils,spth|希尔伯特空间上每个算子，都有不平凡的不变子空间吗？2026 年 12 月公布了一个附 Lean 证明的反例，尚无独立核对。||M~

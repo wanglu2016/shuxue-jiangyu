@@ -1,0 +1,36 @@
+id,system,evidence
+yone,Lean,CategoryTheory.yonedaEquiv
+zorn,Lean,zorn_le
+haar,Lean,MeasureTheory.Measure.haarMeasure
+hold,Lean,inner_le_Lp_mul_Lq
+irra,Lean,irrational_sqrt_two
+lamb0,Lean,irrational_pi
+liou,Lean,transcendental_liouvilleNumber
+eulf,Lean,Complex.exp_pi_mul_I
+bcan,Lean,measure_limsup_atTop_eq_zero
+slln,Lean,ProbabilityTheory.strong_law_ae
+stce,Lean,StoneCech
+eupr,Lean,riemannZeta_eulerProduct
+hame,Lean,Module.Basis.ofVectorSpace
+krul,Lean,Ideal.exists_maximal
+regl,Lean,szemeredi_regularity
+fibo,Lean,Nat.fib
+pige,Lean,Finset.exists_lt_card_fiber_of_mul_lt_card_of_maps_to
+jiax,Lean,Nat.choose_succ_succ
+spth,Lean,cfcHom
+herm,Lean,transcendental_exp
+lind,Lean,Real.transcendental_pi
+caui,Lean,Complex.circleIntegral_eq_zero_of_differentiable_on_off_countable
+clti,Lean,tendstoInDistribution_inv_sqrt_mul_sum_sub
+mini,Lean,Sion.minimax
+diff0,Lean,MeasureTheory.integral_image_eq_integral_abs_det_fderiv_smul
+madh,Lean,Real.tendsto_sum_pi_div_four
+sobo,Lean,eLpNorm_le_eLpNorm_fderiv
+feit,Rocq,Gonthier 等，2012
+kepl,HOL Light / Isabelle,Flyspeck 项目，2014
+ltex,Lean,Liquid Tensor Experiment，2022
+pfrx,Lean,PFR 项目，2023
+capx,Lean,Dahmen、Hölzl、Lewis，2019
+bbea,Rocq,bbchallenge，2024
+jaco,Isabelle,AFP: Jacobian_Counterexample，2026
+cdcc,Lean,随证明一同公布，2026

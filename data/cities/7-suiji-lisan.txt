@@ -1,0 +1,115 @@
+@pro
+pasf|点数分配问题|Problem of points|1654|帕斯卡、费马|法|jiax|赌局中断了，赌注怎么分才公平？两人的通信里诞生了概率论。||
+lawl|大数定律|Law of large numbers|1713|雅各布·伯努利|瑞|pasf,bino|试验次数越多，频率越接近概率。他想了二十年，死后八年才出版。|\bar X_n\to\mu|
+dmlp|棣莫弗–拉普拉斯定理|De Moivre–Laplace theorem|1733|棣莫弗|英|lawl,stir|抛硬币抛多了，出现钟形曲线。正态分布的第一次露面。|\frac1{\sqrt{2\pi}}e^{-x^2/2}|
+baye|贝叶斯定理|Bayes' theorem|1763|贝叶斯|英|pasf|看到证据之后，怎样更新自己的看法。牧师贝叶斯没有发表，是朋友在遗稿里发现的。|P(A|B)=\frac{P(B|A)P(A)}{P(B)}|
+lapp|概率的分析理论|Théorie analytique des probabilités|1812|拉普拉斯|法|dmlp,baye,gfun|“人生最重要的问题，绝大部分其实只是概率问题。”||C
+pois|泊松定理|Poisson limit theorem|1837|泊松|法|dmlp|稀有的事件，发生次数服从泊松分布。最有名的例子是普鲁士骑兵被马踢死的人数。|\frac{\lambda^ke^{-\lambda}}{k!}|
+clti|中心极限定理|Central limit theorem|1901|李雅普诺夫|俄|dmlp,lapp,four|许多小的偶然加在一起，总是钟形曲线，不管每个偶然长什么样。|\frac{S_n-n\mu}{\sigma\sqrt n}\to N(0,1)|
+mark|马尔可夫链|Markov chain|1906|马尔可夫|俄|lawl|只看现在，不看过去。他统计了《叶甫盖尼·奥涅金》里两万个字母来做例子。||C
+bcan|博雷尔–坎泰利引理|Borel–Cantelli lemma|1909|博雷尔、坎泰利|法|lebm,lawl|概率加起来有限的事件，几乎必然只发生有限次。||
+poly0|波利亚随机游走定理|Pólya's recurrence theorem|1921|波利亚|瑞|mark,four|醉汉总能回到家，喝醉的鸟却可能永远回不来。二维和三维不一样。||
+brow|布朗运动|Wiener process|1923|巴舍利耶、爱因斯坦、维纳|美|clti,heat,lebm|处处连续、处处没有方向的随机路线。第一个严格建造的随机过程。|dB_t\sim\sqrt{dt}|C
+kolm|概率的公理化|Probability axioms|1933|柯尔莫哥洛夫|俄|cara,radn,lawl|概率就是总量为 1 的测度。几百年的争论，用几页纸说清楚了。|P(\Omega)=1|C
+slln|强大数定律|Strong law of large numbers|1933|柯尔莫哥洛夫|俄|kolm,bcan|频率不只是“多半”接近概率，而是几乎必然收敛到它。||
+larg|大偏差原理|Large deviations theory|1938|克拉默、瓦拉丹|北|clti,lapp|罕见的事有多罕见，发生时又会以什么方式发生。|P\approx e^{-nI(x)}|C
+itox|伊藤公式|Itô's lemma|1944|伊藤清|日|brow,tayl,kolm|随机世界里的微积分，多出一个二阶项。战时写成，印在油印刊物上。|df=f'\,dB+\tfrac12f''\,dt|
+mart|鞅收敛定理|Doob's martingale convergence theorems|1953|维尔、莱维、杜布|美|kolm,radn|公平的赌局里没有必胜的策略；有界的公平赌局，最后总会尘埃落定。||
+dons|东斯克不变原理|Donsker's theorem|1951|东斯克|美|clti,brow|任何随机游走缩得足够小，都是布朗运动。||
+wign|维格纳半圆律|Wigner semicircle distribution|1955|维格纳|美|prax,clti|大随机矩阵的特征值，分布成一个半圆。原本想解释铀原子核的能级。|\frac1{2\pi}\sqrt{4-x^2}|
+perc|渗流理论|Percolation theory|1957|布罗德本特、哈默斯利|英|kolm,mark|石头里的孔隙多到什么程度，水才能流过去？有一个分明的门槛。||C
+gcor|高斯关联不等式|Gaussian correlation inequality|1972>2014|古普塔等 > 罗延|德|bmin,clti|退休的统计学家刷牙时想到证明，发在一本不起眼的期刊上，三年里几乎没人注意。|P(A\cap B)\ge P(A)P(B)|
+circ1|圆律|Circular law|1984>2010|吉尔科等 > 陶哲轩、范武|美|wign,resi|不对称的随机矩阵，特征值均匀地铺满圆盘。||
+kpzx|KPZ 普适类|Kardar–Parisi–Zhang equation|1986|卡达尔、帕里西、张翼成|美|brow,reno,heat|燃烧的纸边、咖啡渍、排队，起伏都按时间的 1/3 次方增长。|\partial_th=\nu\Delta h+\tfrac\lambda2|\nabla h|^2+\xi|
+slex|施拉姆–勒夫纳演化|Schramm–Loewner evolution|2000|施拉姆|美|brow,rmap,cftx|二维临界现象的随机曲线，全都由一个布朗运动驱动。||
+card0|卡迪公式|Cardy's formula|1992>2001|卡迪 > 斯米尔诺夫|北|perc,cftx,rmap|临界渗流有共形对称，物理学家的公式被证实。||
+regu|正则性结构|Regularity structures|2013|海雷尔|英|kpzx,itox,tayl|给一塌糊涂的随机方程也写出“泰勒展开”，连 KPZ 方程都有了确切含义。||C
+per3|三维临界渗流|Critical percolation in three dimensions|1984>~2026|格里梅特等 > OpenAI 模型|机|perc|恰好在门槛上时，水到底能不能流过去？二维和高维已知不能。2026 年 9 月的手稿称三维也不能。||
+@sta
+leas|最小二乘法|Least squares|1805|勒让德、高斯|法|ftca,fang|误差的平方和最小，就是最好的估计。高斯用它找回了丢失的谷神星。|\min\sum(y_i-\hat y_i)^2|M
+gmar|高斯–马尔可夫定理|Gauss–Markov theorem|1821|高斯|德|leas,dmlp|在线性无偏的估计里，最小二乘是最准的。||
+regr|回归与相关|Regression toward the mean|1886|高尔顿|英|leas,dmlp|高个子父亲的儿子，平均没有父亲高。“回归”这个词就是这么来的。||C
+chi2|卡方检验|Pearson's chi-squared test|1900|K.皮尔逊|英|regr,dmlp|骰子是不是被人动过手脚？第一次有了一把客观的尺子。|\chi^2=\sum\frac{(O-E)^2}{E}|M
+pcax|主成分分析|Principal component analysis|1901|K.皮尔逊|英|svdx,regr|几百个指标，压缩成几个最要紧的方向。||M
+stud|t 检验|Student's t-test|1908|戈塞特|英|chi2|吉尼斯酿酒厂的职员用笔名“学生”发表：样本很少时该怎么办。||M
+fish|似然与费舍尔信息|Maximum likelihood estimation|1922|费舍尔|英|baye,stud|哪组参数最能解释手上的数据，就取哪组。|\hat\theta=\arg\max L(\theta)|M
+anov|实验设计与方差分析|Design of experiments|1925|费舍尔|英|stud,lati|一位女士说她尝得出先加奶还是先加茶。随机化从此成为实验的铁律。||M
+neyp|奈曼–皮尔逊引理|Neyman–Pearson lemma|1933|奈曼、E.皮尔逊|英|fish|两种假设二选一，最好的检验是看似然比。||
+gliv|格利文科–坎泰利定理|Glivenko–Cantelli theorem|1933|格利文科、坎泰利|俄|slln|样本够多，经验分布就一致地逼近真相。“从数据里能学到东西”的数学保证。||
+cram0|克拉默–拉奥下界|Cramér–Rao bound|1945|克拉默、拉奥|印|fish,hold|估计再聪明，精度也有上限。拉奥当时 25 岁。|\operatorname{Var}(\hat\theta)\ge\frac1{I(\theta)}|
+wald|统计决策理论|Statistical decision theory|1950|瓦尔德|美|neyp,mini|统计就是在不确定中作决定，是人和自然之间的博弈。||C
+jame|斯坦悖论|Stein's example|1956|斯坦|美|wald,poly0|同时估计三个以上不相干的量，合在一起“收缩”反而更准。棒球打击率和茶叶价格也一样。||
+expd|感知机|Perceptron|1958|罗森布拉特|美|leas,line|会从错误里学习的机器。报纸说它将来能走路、说话、有意识。||M
+vcth|VC 理论|Vapnik–Chervonenkis theory|1971|瓦普尼克、切尔沃年基斯|俄|gliv|什么样的规律，才能靠有限的样本学会？||
+emal|EM 算法|Expectation–maximization algorithm|1977|邓普斯特、莱尔德、鲁宾|美|fish|有些数据看不见，就先猜，再改，再猜。||M
+boot|自助法|Bootstrapping (statistics)|1979|埃夫龙|美|gliv,mont1|拿手上的数据反复重抽，就能知道自己有多不确定。||M
+back|反向传播|Backpropagation|1986|沃博斯、鲁梅尔哈特、辛顿、威廉斯|美|expd,lagm,sgdx|求导的链式法则，从后往前算一遍。今天所有的大模型都靠它训练。|\frac{\partial L}{\partial w}|M
+uapx|万能逼近定理|Universal approximation theorem|1989|西本科、霍尔尼克等|美|hahb,riez,expd|一层足够宽的神经网络，能逼近任何连续函数。||
+caus|因果图与 do 演算|Causal inference|1995|珀尔|美|baye,wald|区分“看见”和“去做”：吸烟的人里多见肺癌，和让人吸烟会不会得肺癌，是两个问题。|P(y\mid do(x))|C
+fdrx|错误发现率|False discovery rate|1995|本亚米尼、霍赫贝格|以|neyp|一次检验两万个基因，怎样不被巧合淹没。||M
+lass|套索回归|Lasso (statistics)|1996|蒂布希拉尼|加|leas,kktx|在几千个因素里，自动挑出少数真正有用的。|\min\|y-X\beta\|^2+\lambda\|\beta\|_1|M
+tran|Transformer|Transformer (deep learning)|2017|瓦斯瓦尼等|美|back,uapx|《注意力就是你所需要的全部》。九年之后，建在它上面的模型开始证明定理。|\operatorname{softmax}\!\bigl(\tfrac{QK^{\mathsf T}}{\sqrt d}\bigr)V|M
+@cmb
+magi|洛书与幻方|Magic square|80|《大戴礼记》|中||“二九四、七五三、六一八”，横竖斜加起来都是 15。最早的组合数学。||
+jiax|贾宪三角|Pascal's triangle|1050|贾宪、杨辉、帕斯卡|中||每个数是肩上两个数之和。贾宪用它开高次方，比帕斯卡早六百年。|\binom nk=\binom{n-1}{k-1}+\binom{n-1}k|
+fibo|斐波那契数列|Fibonacci sequence|1202|平伽拉、斐波那契|意||兔子生兔子。印度的诗律学者早在千年以前就数过它。|F_{n+1}=F_n+F_{n-1}|
+bino|二项式定理|Binomial theorem|1665|牛顿|英|jiax,viet|牛顿躲瘟疫时把指数推广到分数，得到无穷级数，微积分由此上路。|(1+x)^\alpha=\sum\binom\alpha kx^k|
+pige|鸽巢原理|Pigeonhole principle|1834|狄利克雷|德||十三个人里，必有两个同月出生。||
+gfun|生成函数|Generating function|1730|棣莫弗、欧拉、拉普拉斯|英|bino|把一串数挂在幂级数这根晾衣绳上，一起处理。|\sum a_nx^n|M
+parti|欧拉分拆定理|Euler's partition theorem|1748|欧拉|德|gfun|拆成互不相同的数，和拆成奇数，方法一样多。||
+stei|斯坦纳系与区组设计|Block design|1847|柯克曼、斯坦纳|英|pige|十五个女学生三人一排散步七天，怎样让任何两人恰好同排一次？||
+lati|欧拉三十六军官问题|Mutually orthogonal Latin squares|1782>1901|欧拉 > 塔里|法|magi|六个军团、六种军衔，排不成方阵。但十阶可以：1959 年的反例登上了《纽约时报》头版。||
+hada|阿达马猜想|Hadamard conjecture|1893>|阿达马||dede|每个 4 的倍数阶，都有元素全是 ±1、各行互相垂直的矩阵吗？卡了二十年的 668 阶，2026 年 8 月被找到。||
+vdwt|范德瓦尔登定理|Van der Waerden's theorem|1927|范德瓦尔登|荷|pige|把整数涂成几种颜色，总有任意长的同色等差数列。||
+sper|斯佩纳定理|Sperner's theorem|1928|斯佩纳|德|jiax|互不包含的子集，最多能取多少个？取正中间那一层。|\binom n{\lfloor n/2\rfloor}|
+rams|拉姆齐定理|Ramsey's theorem|1930|拉姆齐|英|pige|完全的混乱是不可能的：六个人里，必有三人互相认识，或三人互不认识。他 26 岁去世。|R(3,3)=6|
+hall|霍尔婚配定理|Hall's marriage theorem|1935|P.霍尔|英|menge0|什么时候能让每个人都配到喜欢的对象？只要没有一群人喜欢的太少。||
+esze|埃尔德什–塞凯赖什定理|Erdős–Szekeres theorem|1935|埃尔德什、塞凯赖什|匈|rams|“幸福结局问题”：提出和解决它的两个人后来结了婚。||
+matd|拟阵|Matroid|1935|惠特尼|美|line,cayt|“线性无关”和“没有圈”，是同一种结构。||C
+poly1|波利亚计数定理|Pólya enumeration theorem|1937|波利亚|瑞|gfun,cayl|转一转就一样的不算，还剩几种项链、几种分子？||
+prob|概率方法|Probabilistic method|1947|埃尔德什|美|rams,kolm|想证明某种东西存在，随便抓一个，算算它合格的概率大不大于零。||M
+dilw|迪尔沃斯定理|Dilworth's theorem|1950|迪尔沃斯|美|hall|最少分成几条队，等于最多有几个人互相不服。||
+kneg|克内泽尔猜想|Kneser's theorem|1955>1978|克内泽尔 > 洛瓦斯|匈|bors,ekrx|一道组合题，用拓扑学的毛球类定理解决。拓扑组合学由此诞生。||
+ekrx|埃尔德什–柯–拉多定理|Erdős–Ko–Rado theorem|1961|埃尔德什、柯召、拉多|英|sper|两两相交的集合最多有几个？1938 年就证出来了，过了二十三年才发表。||
+hale|海尔斯–朱伊特定理|Hales–Jewett theorem|1963|海尔斯、朱伊特|美|vdwt|维数够高的井字棋，不可能下成平局。||
+dism|埃尔德什不同距离问题|Erdős distinct distances problem|1946>2010|埃尔德什 > 古斯、卡茨|美|pige,fina,bezo|平面上 n 个点，至少有多少种不同的距离？多项式把空间切开，问题就解了。||
+unid|单位距离猜想|Erdős unit distance conjecture|1946>!2026|埃尔德什 > OpenAI 模型|机|dism,pige,kumm|n 个点里最多有几对恰好相距 1？2026 年 5 月，AI 用代数数论造出比猜想更多的点阵，多位数学家读懂并重写了证明。||
+sunf|向日葵猜想|Sunflower conjecture|1960>~2026|埃尔德什、拉多 > OpenAI 模型|机|ekrx,rams|集合足够多，就必有几个像花瓣一样只共用同一个花心。2026 年 11 月的手稿声称证明，附有 Lean 证明。||M~
+szem|塞迈雷迪定理|Szemerédi's theorem|1936>1975|埃尔德什、图兰 > 塞迈雷迪|匈|vdwt|密度大于零的整数集合里，有任意长的等差数列。埃尔德什付了 1000 美元。||
+stan|斯坦利上界定理|Upper bound theorem|1975|斯坦利|美|hbas,poin0,hsyz|球面剖分的面数有上限，证明用的是交换代数。||
+unic|并封闭集猜想|Union-closed sets conjecture|1979>|弗兰克尔||sper|一堆集合，两两的并也在里面，那么必有一个元素出现在至少一半的集合中。2022 年推进到 38%。||
+asmx|交错符号矩阵猜想|Alternating sign matrix|1983>1996|米尔斯、罗宾斯、拉姆齐 > 蔡尔伯格、库珀伯格|美|dede,gfun,ybex|一个漂亮的计数公式。蔡尔伯格的证明请了 88 位审稿人。|\prod_{k=0}^{n-1}\frac{(3k+1)!}{(n+k)!}|
+capx|帽集定理|Cap set|2016|克鲁特、列夫、帕奇、埃伦伯格、海斯维特|美|szem,bezo|纸牌游戏 SET 里最多能摆多少张而不成组？多项式方法几页纸解决。||
+hrwx|罗塔–赫伦–威尔士猜想|Heron–Rota–Welsh conjecture|1971>2015|罗塔、赫伦、威尔士 > 阿迪普拉西托、许埈珥、卡茨|美|matd,hodt,cayt|图的着色多项式，系数先增后减。许埈珥给没有几何的对象也造出了霍奇理论。||
+keev|设计的存在性|Existence of designs|1853>2014|斯坦纳 > 基瓦什|英|stei,prob|任何合理的参数，规模够大时都有完美的安排。160 多年的老问题。||
+disc|埃尔德什差异问题|Erdős discrepancy problem|1932>2015|埃尔德什 > 陶哲轩|美|prob,ldir|随便写一串 ±1，按等间隔取出来求和，总会越走越远。网友的一条评论给了他关键提示。||
+kahn|卡恩–卡莱猜想|Kahn–Kalai conjecture|2006>2022|卡恩、卡莱 > Jinyoung Park、Huy Tuan Pham|美|ergr,sunf|随机结构里，某种性质在什么时候突然出现？六页纸。||
+pfrx|马尔顿猜想（PFR）|Freiman's theorem|1999>2023|马尔顿、鲁饶 > 高尔斯、格林、曼纳斯、陶哲轩|英|capx,shan,mlib|“近似的群”离真的群不远。论文贴出三周后，Lean 就验完了全部证明。||
+ramd|对角拉姆齐数的指数改进|Diagonal Ramsey numbers|2023|坎波斯、格里菲思、莫里斯、萨哈斯拉布德|英|rams,prob|埃尔德什 1935 年的上界，八十八年来第一次有了实质改进。|R(k,k)\le(4-\varepsilon)^k|
+@gra
+brid|哥尼斯堡七桥问题|Seven Bridges of Königsberg|1736|欧拉|俄||能不能不重复地走遍七座桥？把城市变成点和线，问题就没有了。||
+kirc|基尔霍夫矩阵树定理|Kirchhoff's theorem|1847|基尔霍夫|德|brid,dede|一个电路里有多少棵生成树？算一个行列式。||
+cayt|凯莱公式|Cayley's formula|1889|凯莱|英|kirc|n 个点能连成多少种不同的树？|n^{n-2}|
+four0|四色定理|Four color theorem|1852>1976|格思里 > 阿佩尔、哈肯|美|five,brid|四种颜色足够给任何地图上色。第一个靠计算机完成的著名证明，用了一千二百小时机时。本图的国家也只需要四种颜色。||
+five|五色定理|Five color theorem|1890|希伍德|英|eulh|肯普 1879 年“证明”了四色定理，十一年后希伍德找出错误，顺手救回了五色。||
+menge0|门格尔定理|Menger's theorem|1927|门格尔|奥|brid|两点之间有几条互不相干的路，等于最少要切断几处。||
+kura|库拉托夫斯基定理|Kuratowski's theorem|1930|库拉托夫斯基|波|brid,eulh|画在纸上必有线交叉的图，里面都藏着 K₅ 或 K₃,₃。三户人家接水电煤气，管道必相交。||
+tura|图兰定理|Turán's theorem|1941|图兰|匈|pige|不许出现完全子图，最多能连多少条边？他在劳动营里没有纸笔，心里想出来的。||
+hadw|哈德维格猜想|Hadwiger conjecture (graph theory)|1943>~2026|哈德维格 > OpenAI 模型|机|four0,rose|四色定理的宏大推广。OpenAI 2026 年 9 月的手稿称找到了反例，附有 Lean 证明。||M~
+reco|重构猜想|Reconstruction conjecture|1942>|凯利、乌拉姆||brid|给你一张图每次去掉一个点后的所有照片，能不能认出原图？||
+tutt|塔特定理|Tutte's theorem|1947|塔特|英|hall|图里有没有完美匹配的充要条件。塔特战时破译过德军的洛伦兹密码机。||
+hadn|平面染色问题|Hadwiger–Nelson problem|1950>|纳尔逊||four0,unid|给平面上所有点染色，相距 1 的不同色，最少几种？2018 年生物学家德格雷把下界提到 5；2026 年有手稿称提到 6。上界是 7。||
+dirc|狄拉克定理|Dirac's theorem|1952|G.狄拉克|英|brid|每个人认识一半以上的人，就能围成一圈，相邻的都认识。||
+ergr|随机图|Erdős–Rényi model|1959|埃尔德什、雷尼|匈|prob,brid|边慢慢加上去，某一刻忽然冒出一个巨大的连通块。||C
+heaw|希伍德猜想|Ringel–Youngs theorem|1890>1968|希伍德 > 林格尔、扬斯|德|five,rsur|在有洞的曲面上画地图，要几种颜色？甜甜圈上要七种。|\left\lfloor\frac{7+\sqrt{1+48g}}2\right\rfloor|
+cdcc|圈双覆盖猜想|Cycle double cover|1973>2026|塞凯赖什、西摩 > OpenAI 模型|机|kura,menge0,matd|没有桥的图，都能用一些圈把每条边恰好盖两次。2026 年 7 月由 AI 证明，附 Lean，图论专家吉伦、乌姆已写出讲解。||
+regl|塞迈雷迪正则引理|Szemerédi regularity lemma|1978|塞迈雷迪|匈|szem,ergr|任何巨大的图，都差不多由几块随机图拼成。||
+expa|扩展图|Expander graph|1973|平斯克、马古利斯|俄|ergr,most,prax|边很少，却四通八达。造出它竟要用到李群。||C
+rama|拉马努金图|Ramanujan graph|1988|卢博茨基、菲利普斯、萨纳克、马古利斯|美|expa,ramt|连通性好到极限的图，靠的是拉马努金猜想。||
+rose|图子式定理|Robertson–Seymour theorem|1970>2004|瓦格纳 > 罗伯逊、西摩|美|kura,menge0|任何对收缩封闭的性质，都只有有限个“病根”。二十篇论文，五百多页。||
+stro|强完美图定理|Strong perfect graph theorem|1961>2006|贝尔热 > 丘德诺夫斯基、罗伯逊、西摩、托马斯|美|dilw,tura|染色数处处等于最大团的图，恰好是不含奇洞和反奇洞的图。||
+sido|西多连科猜想|Sidorenko's conjecture|1986>~2026|西多连科、西蒙诺维茨 > OpenAI 模型|机|tura,ergr|二部图的拷贝数，在随机图里最少吗？2026 年 9 月的手稿称找到了反例。||
+smal|小世界与无标度网络|Small-world network|1998|沃茨、斯特罗加茨、巴拉巴西、阿尔伯特|美|ergr|六度分隔、少数大户，真实的网络既不整齐，也不完全随机。||C
+grli|图的极限|Graphon|2006|洛瓦斯、塞盖迪等|美|regl,mart|一串越来越大的图，极限是一个函数。||C
+ring|林格尔猜想|Ringel's conjecture|1963>2020|林格尔 > 蒙哥马利、波克罗夫斯基、苏达科夫|英|cayt,prob|完全图可以用同一棵树的许多份拷贝恰好拼满。||
+hedt|海德特涅米猜想|Hedetniemi's conjecture|1966>!2019|海德特涅米 > 希托夫|俄|four0,ergr|两张图相乘，染色数取较小的那个吗？五十三年后，三页纸的反例。||

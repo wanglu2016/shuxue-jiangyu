@@ -1,0 +1,78 @@
+@dyn
+odex|常微分方程存在唯一性定理|Picard–Lindelöf theorem|1890|皮卡、林德勒夫|法|ftca,limi|知道现在的状态和变化的规律，未来就唯一确定。|y'=f(x,y),\ y(x_0)=y_0|
+recu|庞加莱回归定理|Poincaré recurrence theorem|1890|庞加莱|法|hamj|盒子里的气体，等得足够久，总会几乎回到最初的样子。只是要等的时间比宇宙的年龄长得多。||
+chao|三体问题与混沌|Three-body problem|1890|庞加莱|法|newt,odex|国王悬赏的征文，他得奖后才发现有错，自费收回重印；改错时看见了混沌。||C
+lyap|李雅普诺夫稳定性|Lyapunov stability|1892|李雅普诺夫|俄|odex|不解方程，只要找到一个一路下降的“能量”，就知道系统稳不稳。||M
+pben|庞加莱–本迪克松定理|Poincaré–Bendixson theorem|1901|庞加莱、本迪克松|北|odex,jorc|平面上不会有混沌，轨道最终要么停下，要么绕圈。||
+h16x|希尔伯特第十六问题|Hilbert's sixteenth problem|1900>|希尔伯特||pben,bezo|平面上的多项式微分方程，最多有几个极限环？连二次的情形都不知道上界。||
+poib|庞加莱–伯克霍夫定理|Poincaré–Birkhoff theorem|1912>1913|庞加莱 > 伯克霍夫|美|chao,hamj|环面两侧反向扭转，中间至少有两个不动点。庞加莱去世前几个月发表，请别人替他证完。||
+juli|朱利亚集与法图集|Julia set|1918|朱利亚、法图|法|mont0,resi|反复代入同一个函数，平面分成平静和混乱两部分。那时没有计算机，他们全凭想象。|z\mapsto z^2+c|C
+mont0|正规族|Montel's theorem|1907|蒙泰尔|法|pica,bolz|一族函数如果集体避开两个值，就能抽出收敛的一列。||
+ergo|遍历定理|Ergodic theorem|1931|伯克霍夫、冯·诺依曼|美|recu,lebm,bolt|沿时间求平均，等于在空间里求平均。统计力学的根本假设，这才有了数学依据。|\frac1n\sum f(T^kx)\to\int f\,d\mu|
+kamx|KAM 定理|Kolmogorov–Arnold–Moser theorem|1954|柯尔莫哥洛夫、阿诺德、莫泽|俄|chao,hamj|小小的扰动，毁不掉大多数有规律的轨道。太阳系大概是安全的。||
+kent|动力系统的熵|Kolmogorov–Sinai entropy|1958|柯尔莫哥洛夫、西奈|俄|ergo,shan|借香农的熵来量一个系统有多乱，解决了两串抛硬币是不是“同一回事”的老问题。||C
+hors|斯梅尔马蹄|Horseshoe map|1960|斯梅尔|美|chao,cset|拉长、折叠、再拉长。混沌的机制就这么简单，而且抹不掉。||C
+hypd|双曲动力系统|Anosov diffeomorphism|1962|阿诺索夫、斯梅尔|俄|hors,hype,ergo|每个方向不是拉伸就是压缩，系统整体反而稳固。||C
+lore|洛伦茨吸引子|Lorenz system|1963|洛伦茨|美|chao|气象学家少输了三位小数，得到完全不同的天气。蝴蝶效应由此得名。2002 年塔克用计算机严格证明它确实存在。|\dot x=\sigma(y-x)|
+shar|沙尔科夫斯基定理|Sharkovskii's theorem|1964|沙尔科夫斯基|俄|ivtx|直线上的连续映射，有周期 3 就有一切周期。||
+osel|奥塞列德茨定理|Oseledets theorem|1965|奥塞列德茨|俄|ergo,lyap|随机地连乘矩阵，几乎总有确定的增长率。||
+x2x3|×2×3 猜想|Furstenberg's ×2 ×3 conjecture|1967>|弗斯滕贝格||ergo,haus|圆周上，同时在乘 2 和乘 3 下不变的测度，除了平凡的还有别的吗？正熵的情形已知没有。||
+furs|弗斯滕贝格对应原理|Furstenberg correspondence|1977|弗斯滕贝格|以|ergo,szem|把整数集合的组合问题，翻译成动力系统的回归问题，给出塞迈雷迪定理的新证明。||
+feig|费根鲍姆普适性|Feigenbaum constants|1978>1982|费根鲍姆 > 兰福德|美|shar,reno|用计算器发现：通往混沌的倍周期步伐，比例总是 4.6692……和具体方程无关。|\delta=4.6692\ldots|
+mand|曼德博集|Mandelbrot set|1982|曼德博、杜阿迪、哈伯德|法|juli,frac|一行公式，画出无穷无尽的花纹。看着像一堆碎片，其实连成一片。||
+mlcx|MLC 猜想|MLC conjecture|1985>|杜阿迪、哈伯德||mand|曼德博集是不是处处局部连通？若是，就等于完全看懂了它。||
+sull|无游荡域定理|No-wandering-domain theorem|1920>1985|法图 > 沙利文|美|juli,teic|有理函数迭代时，平静的区域最终都会循环。沙利文把克莱因群的工具搬了过来。||
+ratn|拉特纳定理|Ratner's theorems|1990|拉特纳|美|marg,ergo,hypd|单幂流的轨道，闭包总是规规矩矩的几何图形，不会是分形。||
+painl|潘勒韦猜想|Painlevé conjecture|1895>1992|潘勒韦 > 夏志宏|美|chao|五个天体，不用相撞，就能在有限时间里把其中一些甩到无穷远。||
+magi0|魔杖定理|Magic wand theorem|2013|埃斯金、米尔扎哈尼|美|ratn,teic|平直曲面的变形轨道，闭包也规规矩矩。台球桌上的问题因此有了答案。||
+@pde
+wave|波动方程|Wave equation|1747|达朗贝尔|法|ftca,newt|琴弦怎样振动。第一个偏微分方程。|u_{tt}=c^2u_{xx}|C
+eule|欧拉流体方程|Euler equations (fluid dynamics)|1757|欧拉|德|newt,wave|没有黏性的理想流体。|\partial_tu+(u\cdot\nabla)u=-\nabla p|C
+lapl|拉普拉斯方程|Laplace's equation|1782|拉普拉斯|法|newt,wave|引力、静电、稳定的温度、肥皂膜，都满足它。解在每一点都等于周围的平均。|\Delta u=0|C
+heat|热方程|Heat equation|1822|傅里叶|法|four,lapl|热怎样散开。布朗运动、期权定价、里奇流都是它的亲戚。|u_t=\Delta u|C
+nsto|纳维–斯托克斯方程|Navier–Stokes equations|1845|纳维、斯托克斯|英|eule|给流体加上黏性。飞机、天气、血液都归它管。|\partial_tu+(u\cdot\nabla)u=\nu\Delta u-\nabla p|C
+caki|柯西–柯瓦列夫斯卡娅定理|Cauchy–Kovalevskaya theorem|1875|柯瓦列夫斯卡娅|德|tayl,lapl|系数和初值都解析的方程，局部必有解。她是欧洲近代第一位数学女博士。||
+diri|狄利克雷原理|Dirichlet's principle|1851>1900|黎曼 > 希尔伯特|德|lapl,eula0|能量最小的那个函数就是解。魏尔斯特拉斯指出最小值未必取得到，希尔伯特把它救了回来。||
+lera|勒雷弱解|Leray weak solutions|1934|勒雷|法|nsto,scha0,hils|三维流体方程的解总是存在的——只要允许它不光滑。唯不唯一，不知道。||
+sobo|索伯列夫嵌入定理|Sobolev embedding theorem|1938|索伯列夫|俄|rifi,diri,hold|平均意义下的导数，能管住函数本身有多好。现代偏微分方程就在这种空间里做。|W^{k,p}\hookrightarrow L^q|
+ellp|椭圆正则性|Elliptic regularity|1940|外尔、绍德尔|美|lapl,sobo|拉普拉斯型方程的解，自动就是光滑的。||
+maam|蒙日–安培方程|Monge–Ampère equation|1950|亚历山德罗夫、波戈列洛夫、尼伦伯格|俄|ellp,cusv|给定曲率，去找曲面。卡拉比猜想、最优运输都归结到它。|\det D^2u=f|C
+male|马尔格朗日–埃伦普赖斯定理|Malgrange–Ehrenpreis theorem|1955|马尔格朗日、埃伦普赖斯|法|dist|常系数的线性方程，总有基本解。||
+lewy|卢伊反例|Lewy's example|1957|卢伊|美|male,caki|一个看似平常的线性方程，处处没有解。大家吃了一惊。||
+dgna|希尔伯特第十九问题|De Giorgi–Nash theorem|1900>1957|希尔伯特 > 德乔治、纳什|意|ellp,sobo|变分问题的解一定光滑吗？德乔治和纳什几乎同时证明，纳什说这让他错过了菲尔兹奖。||
+kdvx|孤立子与 KdV 方程|Soliton|1965|扎布斯基、克鲁斯卡尔|美|wave,lagx|1834 年罗素骑马追了两英里的那道水波。两个孤波相撞之后，各自完好如初。|u_t+6uu_x+u_{xxx}=0|
+hord|赫尔曼德尔定理|Hörmander's condition|1967|赫尔曼德尔|北|lewy,lieg,dist|只能沿少数方向走，配合起来却能到处走，方程的解就仍是光滑的。侧方停车的道理也是这个。||
+ckn0|卡法雷利–科恩–尼伦伯格定理|Caffarelli–Kohn–Nirenberg|1982|卡法雷利、科恩、尼伦伯格|美|lera,haud|就算流体真的会爆，爆的地方在时空里也少得可怜，一维长度为零。||
+visc|粘性解|Viscosity solution|1983|克兰德尔、P.-L.利翁斯|法|hamj,maam,dynp|给不可微的解一个恰当的定义，最优控制的方程从此有了唯一解。||C
+cald|卡尔德隆反问题|Calderón's inverse problem|1980>1987|卡尔德隆 > 西尔维斯特、乌尔曼|美|lapl,ellp|只在身体表面测电流，能不能知道内部的样子？三维以上可以。||
+otra|最优运输的几何|Optimal transport|1987|布雷尼耶、麦卡恩|法|mong,maam|搬土最省力的方案，是某个凸函数的梯度。它量出了概率分布之间的距离。|T=\nabla\varphi|
+onsa|昂萨格猜想|Onsager's conjecture|1949>2018|昂萨格 > 伊塞特|美|eule,nash|流体粗糙到什么程度，没有黏性也会损失能量？分界是 1/3。证明的灵感来自纳什的嵌入定理。||
+vill|非线性朗道阻尼|Landau damping|2009|穆奥、维拉尼|法|bolt,kamx|没有碰撞的等离子体，波也会自己衰减。||
+nspb|纳维–斯托克斯存在性与光滑性|Navier–Stokes existence and smoothness|1934>~2026|勒雷 > OpenAI 模型、阿尔珀格与巴克马斯特|机|nsto,lera,ckn0|三维流体会不会突然“爆掉”？OpenAI 2026 年 9 月公布带外力情形的爆破证明，11 月又有人公布不带外力的版本。形式化是否与命题相符仍有争议，克雷研究所仍列为未决。||
+@phy
+newt|万有引力定律|Newton's law of universal gravitation|1687|牛顿|英|ftca,coni|苹果和月亮服从同一条定律，开普勒的椭圆轨道可以算出来。|F=G\frac{m_1m_2}{r^2}|
+lagx|分析力学|Lagrangian mechanics|1788|拉格朗日|法|newt,eula0|整本书没有一张图。力学成了分析学的一支。|\frac{d}{dt}\frac{\partial L}{\partial\dot q}=\frac{\partial L}{\partial q}|C
+hamj|哈密顿力学|Hamiltonian mechanics|1833|哈密顿|英|lagx|位置和动量平起平坐。一百年后，量子力学正好用得上。|\dot q=\frac{\partial H}{\partial p},\ \dot p=-\frac{\partial H}{\partial q}|C
+maxw|麦克斯韦方程组|Maxwell's equations|1865|麦克斯韦|英|stok,lapl,wave|电、磁、光是一回事。算出来的波速正好是光速。|dF=0,\ d{\star}F=J|
+bolt|玻尔兹曼方程与 H 定理|Boltzmann equation|1872|玻尔兹曼|奥|newt,lapp|从无数分子的碰撞里，推出时间有方向。墓碑上刻着熵的公式。|S=k\log W|
+gibb|统计力学系综|Statistical ensemble|1902|吉布斯|美|bolt,hamj|不看一个系统，而看所有可能的系统。||C
+spec0|狭义相对论与闵可夫斯基时空|Minkowski space|1908|爱因斯坦、庞加莱、闵可夫斯基|德|maxw,erla|“从此，单独的空间和单独的时间都注定消隐。”|ds^2=-c^2dt^2+dx^2+dy^2+dz^2|
+gene|爱因斯坦场方程|Einstein field equations|1915|爱因斯坦|德|tens,spec0,riem|物质告诉时空怎样弯曲，时空告诉物质怎样运动。|G_{\mu\nu}=8\pi T_{\mu\nu}|
+noes|诺特定理|Noether's theorem|1918|诺特|德|lagx,lieg|每一种连续的对称，对应一个守恒量。时间不变性给出能量守恒。||
+qmfo|量子力学的数学基础|Mathematical formulation of quantum mechanics|1932|海森堡、薛定谔、冯·诺依曼|德|hils,spth,hamj|状态是希尔伯特空间里的向量，测量是算子。|i\hbar\,\partial_t\psi=H\psi|C
+dira|狄拉克方程|Dirac equation|1928|狄拉克|英|spec0,qmfo0,quat|为了给方程开平方，他被迫引进旋量，顺带预言了反物质。|(i\gamma^\mu\partial_\mu-m)\psi=0|
+qmfo0|矩阵力学与波动力学|Matrix mechanics|1925|海森堡、玻恩、若尔当、薛定谔|德|matr,hamj,wave|海森堡在小岛上算出一套不交换的乘法，玻恩认出那是矩阵。|[q,p]=i\hbar|C
+isin|昂萨格解|Ising model|1944|伊辛、昂萨格|美|gibb,perr|二维磁铁的模型能精确解出来，相变第一次有了严格的数学。|T_c=\frac{2}{\ln(1+\sqrt2)}|
+feyn|费曼路径积分|Path integral formulation|1948|费曼|美|qmfo,lagx,brow|粒子同时走过所有的路。物理学家天天用，数学家至今没能完全说清它是什么。|\int e^{iS/\hbar}\,\mathcal D\varphi|M
+ymil|杨–米尔斯方程|Yang–Mills equations|1954|杨振宁、米尔斯|美|maxw,cart0,lieg|把电磁学推广到非交换的对称，写出后才发现，它就是数学家的纤维丛联络。标准模型立在它上面。|D_A{\star}F_A=0|
+bell|贝尔不等式|Bell's theorem|1964|贝尔|瑞|qmfo,kolm|量子的关联，任何“事先写好答案”的理论都解释不了。实验站在量子一边。||
+pens|彭罗斯奇点定理|Penrose–Hawking singularity theorems|1965|彭罗斯、霍金|英|gene,riem,haus|恒星坍缩后必有奇点。用拓扑证明的物理定理，2020 年得了诺贝尔奖。||
+ybex|杨–巴克斯特方程|Yang–Baxter equation|1967|杨振宁、巴克斯特|美|isin|三条线相交，先交哪两条都一样。可解模型、量子群和纽结都绕着它转。|R_{12}R_{13}R_{23}=R_{23}R_{13}R_{12}|
+cosm|宇宙监督猜想|Cosmic censorship hypothesis|1969>|彭罗斯||pens|奇点总是藏在黑洞里，不会赤裸裸地露出来吗？||
+reno|重整化群|Renormalization group|1971|K.威尔逊|美|isin,feyn|退远一点看，再退远一点看，很多不同的系统会变成同一个样子。||M
+posm|正质量定理|Positive energy theorem|1960>1979|阿诺维特等 > 孙理察、丘成桐|美|gene,plat0|孤立系统的总质量不会是负的。证明用的是肥皂膜。||
+cftx|共形场论|Conformal field theory|1984|别拉文、波利亚科夫、扎莫洛奇科夫|俄|reno,kacm|临界点上的二维系统，对称多到几乎能把一切算出来。||C
+tqft|拓扑量子场论|Topological quantum field theory|1988|维滕、阿蒂亚|美|jone,ymil,feyn,cate|只在乎形状、不在乎距离的物理理论。维滕用它解释了琼斯多项式。||C
+mirr|镜像对称|Mirror symmetry (string theory)|1991|坎德拉斯等|美|cala,cftx,schb|弦论算出五次三维流形上曲线的条数，和数学家算的对不上。后来发现，是数学家的程序有错。|317206375|
+ymmg|杨–米尔斯存在性与质量间隙|Yang–Mills existence and mass gap|2000>|贾菲、维滕||ymil,feyn|千禧年大奖难题。2026 年 10 月有 AI 给出“存在性”一半的证明，专家委员会确认其符合标准表述；质量间隙仍然未决。||
+h6xx|希尔伯特第六问题（气体动理论）|Hilbert's sixth problem|1900>2025|希尔伯特 > 邓煜、哈尼、马骁|美|bolt,nsto,eule|从牛顿力学出发，经过玻尔兹曼方程，严格推出流体方程。邓煜因相关工作获 2026 年菲尔兹奖。||

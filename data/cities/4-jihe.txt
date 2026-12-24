@@ -1,0 +1,156 @@
+@geo
+thal|泰勒斯定理|Thales's theorem|-585|泰勒斯|希||半圆上的圆周角是直角。传统上认为这是第一条带着“证明”的定理。||
+pyth|勾股定理|Pythagorean theorem|-500|毕达哥拉斯学派|希|thal,trip|直角三角形两直角边的平方和，等于斜边的平方。巴比伦人早就会用，《周髀算经》也有记载；它是全图被依赖得最多的结果之一。|a^2+b^2=c^2|
+plat|正多面体只有五种|Classification of Platonic solids|-360|泰阿泰德|希|thal|四、六、八、十二、二十面体，再也没有别的。《几何原本》以它压卷。||
+elem|几何原本|Euclid's Elements|-300|欧几里得|希|syll,pyth,plat,prop0|从五条公设推出四百多个命题。两千多年里，“数学”基本上就等于这种写法。||C
+circ0|化圆为方|Squaring the circle|-440>1882|阿那克萨戈拉 > 林德曼|德|elem,lind,wanz|只用尺规，能不能作一个与圆等面积的正方形？悬了两千三百年，因为 π 是超越数，不能。||
+wanz|三等分角与倍立方|Impossibility of angle trisection|-430>1837|希腊几何学家 > 旺策尔|法|elem,anag,cycl,aruf|尺规作不出三等分角，也作不出体积两倍的立方体。旺策尔的证明当时几乎没人注意。||
+prop0|比例论|Eudoxus's theory of proportion|-370|欧多克索斯|希|irra|怎样比较两个不可公度的量？他的定义，两千年后成了戴德金构造实数的蓝本。||C
+archi|球的表面积与体积|On the Sphere and Cylinder|-225|阿基米德|希|elem,exha|球是外切圆柱的三分之二，体积和表面积都是。他要人把这个图形刻在自己墓碑上。|V=\tfrac43\pi r^3,\quad S=4\pi r^2|
+coni|圆锥曲线论|Conic section|-210|阿波罗尼奥斯|希|elem|椭圆、抛物线、双曲线的名字都是他起的。一千八百年后，开普勒发现行星就走在上面。||C
+para|平行公设问题|Independence of the parallel postulate|-300>1829|欧几里得 > 高斯、鲍耶、罗巴切夫斯基|俄|elem|第五公设能不能由前四条推出？两千年里无数人自以为证出来了。答案是不能，换掉它，几何照样成立。||
+isop|等周问题|Isoperimetric theorem|-150>1879|芝诺多罗斯 > 魏尔斯特拉斯|德|elem,eula0|同样长的绳子，围成圆时面积最大。人人知道，严格证明却要等到十九世纪。|4\pi A\le L^2|
+hero|海伦公式|Heron's formula|60|海伦|希|elem|只知三边长，就能求三角形面积。秦九韶的“三斜求积术”与它等价。|\sqrt{s(s-a)(s-b)(s-c)}|
+ptol|托勒密定理|Ptolemy's theorem|150|托勒密|希|elem|圆内接四边形，对角线之积等于两组对边之积的和。他用它造出弦表，也就是最早的三角函数表。|AC\cdot BD=AB\cdot CD+BC\cdot DA|
+liuh|割圆术|Liu Hui's π algorithm|263|刘徽|中|pyth|“割之弥细，所失弥少。”从正六边形割到 192 边形，再用外推相当于 3072 边形，得 π≈3.1416。|\pi\approx3.1416|M
+papp|帕普斯六边形定理|Pappus's hexagon theorem|340|帕普斯|希|elem,coni|六个点分在两条直线上，交叉连线，三个交点必在一条直线上。没有长度和角度，只有相交。||
+zuch|祖冲之圆周率|Zu Chongzhi's π|480|祖冲之|中|liuh|算到小数点后七位，并给出 355/113。这个精度九百多年无人超过。|3.1415926<\pi<3.1415927|
+brah|婆罗摩笏多公式|Brahmagupta theorem|628|婆罗摩笏多|印|hero,ptol|海伦公式推广到圆内接四边形。||
+trig|三角学|Trigonometry|1250|纳西尔丁·图西|伊|ptol,brah|第一次把三角学从天文学里独立出来，写成一门学问，给出正弦定理。|\frac a{\sin A}=\frac b{\sin B}=\frac c{\sin C}|C
+anag|解析几何|Analytic geometry|1637|笛卡尔、费马|荷|elem,viet,coni|给点以坐标，给曲线以方程。几何和代数从此合流，微积分才有了舞台。|(x-a)^2+(y-b)^2=r^2|C
+desa|笛沙格定理|Desargues's theorem|1639|笛沙格|法|papp|透视画法背后的几何。平面上它要费力证明，在空间里一眼就看得出来。||
+pasc|帕斯卡定理|Pascal's theorem|1640|帕斯卡|法|papp,coni,desa|圆锥曲线的内接六边形，三组对边的交点共线。他当时十六岁。||
+cycl|正十七边形|Gauss–Wantzel theorem|1796|高斯|德|elem,imag,anag|两千年来第一个新的尺规正多边形。十八岁的高斯因此决定不学语言，学数学。|\cos\tfrac{2\pi}{17}|
+caur|柯西刚性定理|Cauchy's theorem (geometry)|1813|柯西|法|elem,eulh|凸多面体的每个面定了，整体就晃不动。||
+proj|射影几何|Projective geometry|1822|彭赛列|法|desa,pasc|在俄国战俘营里，凭记忆重建了整门几何。平行线在无穷远处相交。||C
+hype|双曲几何|Hyperbolic geometry|1829|罗巴切夫斯基、鲍耶|俄|para,trig|过直线外一点，有无数条平行线。鲍耶写信给父亲说：我从虚无中创造了一个新世界。||C
+erla|埃尔朗根纲领|Erlangen program|1872|克莱因|德|proj,hype,galo|什么是几何？就是研究在一群变换下不变的性质。换一个群，就换一种几何。||C
+bmin|布伦–闵可夫斯基定理|Brunn–Minkowski theorem|1887|布伦、闵可夫斯基|瑞|isop,cava|两个形体“相加”，体积的 n 次方根至少是各自之和。||
+hilg|几何基础|Hilbert's axioms|1899|希尔伯特|德|elem,hype,proj|用二十来条公理把欧氏几何重新立稳。他说，点、线、面换成桌子、椅子、啤酒杯也一样成立。||C
+dehn|希尔伯特第三问题|Dehn invariant|1900|德恩|德|elem,prop0|等体积的两个多面体，不一定能剪开重拼成对方。所以求棱锥体积绕不开极限。||
+kepl|开普勒猜想|Kepler conjecture|1611>1998|开普勒 > 黑尔斯、弗格森|美|archi,lpro|水果摊上堆橙子的办法就是最密的。证明含 3GB 计算数据，审稿人说“99% 确定”，黑尔斯又花十一年让计算机逐步验证。|\frac{\pi}{\sqrt{18}}\approx0.7405|
+insq|内接正方形问题|Inscribed square problem|1911>|特普利茨||jorc|任意画一条闭合曲线，上面总能找到正方形的四个顶点吗？光滑的能，任意连续的还不知道。||
+borp|博苏克分割猜想|Borsuk's conjecture|1933>!1993|博苏克 > 卡恩、卡莱|以|bors,ekrx|任何物体都能切成 n+1 块，每块直径更小吗？维数很高时不行，反例来自组合学。||
+mahl|马勒猜想|Mahler conjecture|1939>~2026|马勒 > OpenAI 模型|机|hmin,bmin|凸体和它的对偶，体积之积最小是多少？2026 年 9 月的手稿声称对一切凸体证明，附有 Lean 证明。||M~
+penr|彭罗斯铺砌|Penrose tiling|1974|彭罗斯|英|crys,wopr|两种砖就能铺满平面而永不重复。后来在合金里发现了这样的“准晶体”。|\varphi=\tfrac{1+\sqrt5}2|
+sofa|移动沙发问题|Moving sofa problem|1966>~2024|莫泽 > 白镇桁|美|isop|能拐过直角走廊的最大沙发有多大？2024 年 11 月公布的 119 页预印本称，1992 年的那个形状就是最优。|\approx2.2195|
+vias|八维与二十四维球堆积|Sphere packing in dimension 8|2016|维亚佐夫斯卡等|德|kepl,mofo,leec,four|第 8 维和第 24 维的最密堆法，用一个“魔法函数”就证完了，只有 23 页。|\frac{\pi^4}{384}|
+hatx|单块非周期铺砌|Einstein problem|2023|D.史密斯、迈尔斯、卡普兰、古德曼–施特劳斯|英|penr|退休印刷工史密斯剪纸时发现的“帽子”：只用一种形状，就能铺满平面而永不重复。||
+@dg
+gaut|高斯绝妙定理|Theorema Egregium|1827|高斯|德|anag,cusv|曲面弯不弯，住在曲面上的蚂蚁自己就能量出来。所以地图不可能完全不失真。|K=\frac{LN-M^2}{EG-F^2}|
+cusv|曲线与曲面的曲率|Curvature|1760|欧拉、蒙日|德|ftca,anag|曲面在一点朝各个方向的弯曲程度，由两个主曲率决定。||C
+gabo|高斯–博内定理|Gauss–Bonnet theorem|1848|高斯、博内|法|gaut,eulh|把曲面上的弯曲全加起来，只和它有几个洞有关。局部的几何决定整体的拓扑。|\int_M K\,dA=2\pi\chi(M)|
+riem|黎曼几何|Riemannian geometry|1854|黎曼|德|gaut,hype|就职演讲《论几何基础的假设》：空间可以有任意维，弯曲可以处处不同。六十年后爱因斯坦正好用上。|ds^2=g_{ij}dx^idx^j|C
+darb|达布定理|Darboux's theorem|1882|达布|法|hamj,cusv|辛几何里没有局部的差别，所有空间凑近了看都一样。有意思的只在整体。||
+tens|张量分析|Tensor calculus|1900|里奇、列维-奇维塔|意|riem,sylv|不管坐标怎么换，等式都成立的写法。爱因斯坦向格罗斯曼求助，学的就是它。||C
+leci|列维-奇维塔联络|Levi-Civita connection|1917|列维-奇维塔|意|tens,gene0|弯曲空间里怎样算“平行移动”。||C
+plat0|普拉托问题|Plateau's problem|1760>1930|拉格朗日 > 道格拉斯、拉多|美|eula0,cusv,diri|铁丝圈蘸肥皂水，总有一张面积最小的膜。道格拉斯因此得到首届菲尔兹奖。||
+cart|活动标架与联络|Cartan connection|1923|É.嘉当|法|lieg,leci,extd|把克莱因的“群”和黎曼的“弯曲”合成一种几何。规范场论的数学就是它。||C
+mors|莫尔斯理论|Morse theory|1934|莫尔斯|美|homo,eula0|水位慢慢上涨，岛屿何时出现、何时连通、何时合围，全由山峰、山口和谷底决定。||M
+chgb|陈–高斯–博内定理|Chern–Gauss–Bonnet theorem|1944|陈省身|美|gabo,cart,fibr|高斯–博内在任意偶数维的内蕴证明，只有六页。陈省身自认是一生最好的工作。|\int_M\operatorname{Pf}(\Omega)=(2\pi)^n\chi(M)|
+cher|陈类|Chern class|1946|陈省身|美|chgb,coho|量出一个复向量丛“扭”了多少。它进了代数几何、指标定理，也进了物理学。|c_k(E)\in H^{2k}(M;\mathbb Z)|C
+nash|纳什嵌入定理|Nash embedding theorem|1956|纳什|美|riem,whie|任何弯曲的空间，都能不走样地放进高维平直空间里。||
+cala|卡拉比猜想|Calabi conjecture|1954>1977|卡拉比 > 丘成桐|美|cher,kahl,maam|复流形的里奇曲率可以任意指定。丘成桐先宣布它错了，后来又证明它是对的。弦论里的额外维空间由此得名。|\operatorname{Ric}(\omega)=0|
+yama|山边问题|Yamabe problem|1960>1984|山边英彦 > 特吕丁格、奥宾、孙理察|美|riem,sobo,posm|能不能把弯曲抹匀，让总的曲率处处一样？最后一步竟用到广义相对论的正质量定理。||
+sphe|可微球面定理|Sphere theorem|1951>2007|劳赫 > 布伦德尔、孙理察|美|riem,ricc|处处差不多一样弯的空间，就是球面。||
+ricc|里奇流|Ricci flow|1982|R.哈密顿|美|riem,heat|像热传导那样，让弯曲自己慢慢摊平。二十年后，它攻下了庞加莱猜想。|\partial_tg=-2\operatorname{Ric}(g)|M
+nosq|非压缩定理|Non-squeezing theorem|1985|格罗莫夫|法|darb,ellp|辛变换下，大球钻不进细圆柱，哪怕体积足够。人称“辛骆驼穿不过针眼”。||
+floe|弗洛尔同调|Floer homology|1988|弗洛尔|美|mors,nosq,anoc|无穷维空间上的莫尔斯理论。为解决阿诺德猜想而造，后来成了低维拓扑的主力。||C
+anoc|阿诺德猜想|Arnold conjecture|1965>1998|阿诺德 > 弗洛尔、刘刚与田刚、深谷贤治与小野薰等|日|poib,darb,mors|哈密顿系统的不动点个数，不少于空间的“洞”数。有理系数的情形 1998 年前后由几组人证明。||
+yaum|丘成桐极小曲面猜想|Yau's conjecture|1982>2018|丘成桐 > 马克斯、内维斯、宋德浓|美|plat0,mors|每个闭的三维空间里，都有无穷多个极小曲面。||
+will|威尔莫尔猜想|Willmore conjecture|1965>2012|威尔莫尔 > 马克斯、内维斯|美|cusv,mors,plat0|最“省力”的轮胎形状，弯曲总能量是 2π²。|\int H^2\ge2\pi^2|
+ytdx|丘–田–唐纳森猜想（法诺情形）|Yau–Tian–Donaldson conjecture|1997>2015|丘成桐、田刚、唐纳森 > 陈秀雄、唐纳森、孙崧、田刚|美|cala,gitx|爱因斯坦度量存不存在，等价于一个纯代数的稳定性条件。||
+@at
+eulh|欧拉多面体公式|Euler's polyhedron theorem|1752|欧拉|德|plat|顶点数减棱数加面数，永远等于 2。拓扑学的第一条定理。|V-E+F=2|
+homo|同调|Homology|1895|庞加莱|法|eulh,riem,stok|《位置分析》：用代数来数一个空间有几个洞。论文里的错误，他用五篇补充慢慢改正。|H_n=\ker\partial_n/\operatorname{im}\partial_{n+1}|C
+fund|基本群|Fundamental group|1895|庞加莱|法|homo,cayl,rsur|把空间里所有的绳圈收集起来，能缩掉的不算，剩下的组成一个群。|\pi_1(S^1)\cong\mathbb Z|C
+brou|布劳威尔不动点定理|Brouwer fixed-point theorem|1911|布劳威尔|荷|homo|搅一搅咖啡，总有一点回到了原位。经济学里均衡的存在就靠它。|f(x)=x|
+hair|毛球定理|Hairy ball theorem|1912|庞加莱、布劳威尔|荷|brou,homo|长毛的球梳不平，总有一个旋。所以地球上永远有一处无风。||
+lefs|莱夫谢茨不动点定理|Lefschetz fixed-point theorem|1926|莱夫谢茨|美|brou,homo|一个映射有几个不动点，看它在同调上的迹。韦伊猜想的灵感就来自这里。|\sum(-1)^k\operatorname{tr}(f_*|H_k)|
+derh|德拉姆定理|De Rham's theorem|1931|德拉姆|瑞|homo,extd|解微分方程时遇到的障碍，恰好就是空间的洞。|H^k_{dR}(M)\cong H^k(M;\mathbb R)|
+hopf|霍普夫纤维化|Hopf fibration|1931|霍普夫|瑞|fund,quat|三维球面由一圈圈互相套着的圆组成，每个圆对应二维球面上的一点。高维球面之间第一次发现了“非平凡”的关系。|S^1\to S^3\to S^2|
+bors|博苏克–乌拉姆定理|Borsuk–Ulam theorem|1933|博苏克、乌拉姆|波|brou|此刻地球上必有一对对跖点，气温和气压都完全相同。||
+hgrp|高阶同伦群|Homotopy group|1935|切赫、胡雷维奇|荷|fund,hopf|把圆圈换成球面。定义很简单，球面自己的同伦群却至今算不完。|\pi_n(X)|C
+coho|上同调|Cohomology|1935|亚历山大、柯尔莫哥洛夫、惠特尼|美|homo,derh|同调的对偶，多了一种乘法。|H^p\otimes H^q\to H^{p+q}|C
+fibr|纤维丛|Fiber bundle|1935|惠特尼、斯廷罗德|美|hopf,coho|局部看像一个乘积，整体上可能拧着，比如莫比乌斯带。||C
+whie|惠特尼嵌入定理|Whitney embedding theorem|1936|惠特尼|美|riem,brou|n 维的光滑空间，都能放进 2n 维的平直空间。||
+esax|艾伦伯格–斯廷罗德公理|Eilenberg–Steenrod axioms|1945|艾伦伯格、斯廷罗德|美|coho|各种同调算法原来都是同一个，只要满足几条公理。||C
+sseq|谱序列|Spectral sequence|1946|勒雷、塞尔|法|coho,fibr|勒雷在战俘营里想出来的逐步逼近法。塞尔用它算出了大批球面同伦群。|E_2^{p,q}\Rightarrow H^{p+q}|M
+thom|托姆配边理论|Cobordism|1954|托姆|法|sseq,fibr,whie|哪些空间能当另一个空间的边界？几何问题一下变成了同伦计算。||C
+exot|怪球面|Exotic sphere|1956|米尔诺|美|thom,hsig,mors|拓扑上是七维球面，光滑结构却不同，一共 28 种。“光滑”和“连续”从此分了家。||
+bott|博特周期性|Bott periodicity theorem|1957|博特|美|mors,hgrp,lieg|酉群的同伦群每隔 2 重复一次，正交群每隔 8 重复一次。毫无征兆的规律。|\pi_{n+2}(U)\cong\pi_n(U)|
+hcob|高维庞加莱猜想|H-cobordism theorem|1961|斯梅尔|美|mors,whie,poin|五维以上反而容易，因为有地方腾挪。斯梅尔说是在里约的海滩上想出来的。||
+adam|霍普夫不变量一|Adams' theorem|1960|J.F.亚当斯|英|hopf,sseq,frob|能做除法的“数”，只有 1、2、4、8 维。代数问题，靠拓扑解决。||
+topk|拓扑 K 理论|Topological K-theory|1961|阿蒂亚、希策布鲁赫|德|kzer,bott,fibr|用向量丛来做上同调，许多难题忽然变短了。||C
+indx|指标定理|Atiyah–Singer index theorem|1963|阿蒂亚、辛格|美|topk,cher,riro2,ellp|微分方程解的个数（分析），等于空间的扭曲（拓扑）。高斯–博内、黎曼–罗赫都是它的特例。|\operatorname{ind}D=\int_M\hat A(M)\operatorname{ch}(E)|
+borc|博雷尔猜想|Borel conjecture|1953>~2026|博雷尔 > OpenAI 模型|机|most,hcob|“洞”都集中在基本群里的闭流形，由基本群完全决定吗？2026 年 10 月的手稿称四维有反例，高维仍未决。||
+novi|诺维科夫猜想|Novikov conjecture|1965>|S.诺维科夫||hsig,indx,fund|高阶的符号差是不是同伦不变量？对非常多的群已经证明，一般情形还没有。||
+rati|有理同伦论|Rational homotopy theory|1969|奎伦、沙利文|美|hgrp,mode,derh|扔掉挠的部分，同伦类型就能完全用代数写出来。||C
+kerv|凯尔韦尔不变量问题|Kervaire invariant|1969>2009|布劳德 > 希尔、霍普金斯、拉文内尔|美|exot,hcob,topk|这种特殊的流形只可能出现在 2、6、14、30、62、126 维。最后的 126 维 2024 年宣布解决。||
+tele|望远镜猜想|Telescope conjecture|1984>!2023|拉文内尔 > 伯克伦德、哈恩、利维、施兰克|美|sseq,topk,hkth|同伦论最后一条悬着的大猜想，被证明是错的：球面的同伦群比想象的更丰富。||
+pers|持续同调|Persistent homology|2002|埃德尔斯布鲁纳、莱切尔、佐莫罗迪安|美|homo,mors|从一团数据点里找出“形状”：哪些洞是真的，哪些只是噪声。||M
+@lt
+knot|亚历山大多项式|Alexander polynomial|1928|亚历山大|美|fund,homo,dede|给每个绳结配一个多项式，不同就一定解不成对方。|\Delta_{3_1}(t)=t-1+t^{-1}|
+poin|庞加莱猜想|Poincaré conjecture|1904>2003|庞加莱 > 佩雷尔曼|俄|fund,homo,ricc,geoc|没有洞的三维闭空间就是球面。佩雷尔曼把证明贴上网就走了，拒领菲尔兹奖和百万美元。|\pi_1(M^3)=1\Rightarrow M\cong S^3|
+dehl|德恩引理|Dehn's lemma|1910>1957|德恩 > 帕帕基里亚科普洛斯|美|fund,jorc|德恩的证明有洞，补了 47 年。之后绳结能不能解开，终于有了代数判据。||
+hauv|主猜想|Hauptvermutung|1908>!1961|施泰尼茨、蒂策 > 米尔诺|美|homo,exot|同一个空间的两种三角剖分，总能细分成一样吗？不能。||
+hako|哈肯算法|Haken manifold|1961|哈肯|德|dehl|沿着曲面把三维空间一刀刀切开，就能判断一个结是不是能解开的。||M
+trig0|三角剖分猜想|Triangulation conjecture|1926>!2013|克内泽尔 > 马诺列斯库|美|homo,floe,seib|每个流形都能用三角形（及其高维版本）拼成吗？五维以上都有拼不成的。||
+most|莫斯托刚性定理|Mostow rigidity theorem|1968|莫斯托|美|hype,lieg,fund|三维以上的双曲空间没有一点弹性：拓扑定了，形状和体积就全定了。二维的橡皮泥到三维成了石头。||
+kntc|纽结由补空间决定|Gordon–Luecke theorem|1908>1989|蒂策 > 戈登、吕克|美|dehl,knot|挖掉绳结剩下的空间一样，绳结就一样。||
+thsu|瑟斯顿曲面分类|Nielsen–Thurston classification|1976|瑟斯顿|美|teic,fund|揉捏曲面只有三种方式：转几下就复原、能沿着曲线拆开、或者像揉面一样混乱。||
+free|四维拓扑庞加莱猜想|Freedman's theorem|1982|弗里德曼|美|poin,hcob|四维的连续版本。证明用到无穷层层嵌套的“卡森柄”，如今读得懂的人寥寥无几。||
+geoc|几何化猜想|Geometrization theorem|1982>2003|瑟斯顿 > 佩雷尔曼|俄|hype,most,ricc,hako|三维空间切开之后，每一块都是八种标准几何之一。庞加莱猜想只是其中一个特例。||
+dona|唐纳森定理|Donaldson's theorem|1983|唐纳森|英|ymil,indx,free|用物理学的瞬子方程研究四维空间，发现四维与众不同：平直的四维空间居然有无穷多种光滑结构。|\mathbb R^4_{\text{exotic}}|
+jone|琼斯多项式|Jones polynomial|1984|琼斯|美|knot,vonn|研究算子代数时，意外撞上一个全新的纽结不变量。|V_{3_1}(t)=t^{-1}+t^{-3}-t^{-4}|
+seib|塞伯格–维滕不变量|Seiberg–Witten invariants|1994|塞伯格、维滕|美|dona,tqft|换一组简单得多的方程，几周之内，唐纳森理论十年的成果被重新证明了一遍。||
+volc|体积猜想|Volume conjecture|1997>|卡沙耶夫、村上兄弟||jone,most,quan|绳结的量子不变量，算到极限会给出它补空间的双曲体积。|\lim\frac{2\pi\log\lvert J_N\rvert}{N}=\operatorname{vol}|
+khov|霍瓦诺夫同调|Khovanov homology|2000|霍瓦诺夫|美|jone,homa|琼斯多项式是一个影子，背后有一整套同调。它能认出不打结的圈。||C
+vhak|虚拟哈肯猜想|Virtually Haken conjecture|1968>2012|瓦尔德豪森 > 怀斯、阿戈尔|美|hako,geoc,hypg|每个三维空间，绕几圈之后都能沿曲面切开。瑟斯顿留下的问题清单就此基本清空。||
+conw|康威结不是切片结|Conway knot|1970>2020|康威 > 皮奇里洛|美|knot,khov|11 个交叉的结，悬了五十年。研究生皮奇里洛利用业余时间，不到一周解决。||
+s4pc|光滑四维庞加莱猜想|Smooth 4D Poincaré conjecture|1982>~2026|弗里德曼等 > OpenAI 模型|机|free,dona,khov|四维球面有没有“怪”的光滑结构？OpenAI 2026 年 12 月 4 日的手稿称造出了怪四维球面，即猜想不成立；Lean 部分通过外部核对。||M~
+cann|坎农猜想|Cannon's conjecture|1994>~2026|坎农 > OpenAI 模型|机|hypg,geoc|边界是球面的双曲群，来自三维双曲几何吗？OpenAI 2026 年 9 月的手稿声称证明。||
+@gt
+cset|康托尔集|Cantor set|1883|康托尔|德|unco|一条线段，挖掉中间三分之一，再挖，再挖……剩下的长度是零，点却和原来一样多。||C
+jorc|若尔当曲线定理|Jordan curve theorem|1887|若尔当|法|real,limi|不自交的闭曲线把平面分成里外两块。看着是废话，证明却难倒了很多人。||
+pean0|皮亚诺曲线|Space-filling curve|1890|皮亚诺|意|unco,limi|一条连续的线，填满整个正方形。“维数”这个词从此需要重新定义。||
+hebo|海涅–博雷尔定理|Heine–Borel theorem|1895|海涅、博雷尔|法|bolz|有界闭集能用有限个小区间盖住。“紧致”的概念由此而来。||
+bair|贝尔纲定理|Baire category theorem|1899|贝尔|法|cset,hebo|完备的空间，不可能由可数个“瘦”的集合拼成。它能证明许多怪东西不但存在，而且到处都是。||ac
+metr|度量空间|Metric space|1906|弗雷歇|法|hebo,real|只要能谈距离，就能谈极限。函数、图形、单词之间都可以有距离。|d(x,z)\le d(x,y)+d(y,z)|C
+inva|维数不变性|Invariance of domain|1911|布劳威尔、勒贝格|荷|pean0,brou|连续地一一对应，不会改变维数。平面和空间终究不同。||
+haus|拓扑空间|Topological space|1914|豪斯多夫|德|metr,acho|连距离都不要了，只留下“开集”。近与远的概念抽象到了底。||C
+tiet|蒂策扩张定理|Tietze extension theorem|1915|蒂策|奥|metr|闭集上的连续函数，总能连续地延拓到整个空间。||
+urys|乌雷松度量化定理|Urysohn metrization theorem|1925|乌雷松|俄|haus,tiet|哪些拓扑空间其实有距离。乌雷松前一年在法国海边游泳时溺亡，只活了 26 岁。||
+tych|吉洪诺夫定理|Tychonoff's theorem|1930|吉洪诺夫|俄|haus,hebo,acho|任意多个紧空间相乘还是紧的。它和选择公理完全等价。|\prod_iX_i|AC=
+stor|斯通表示定理|Stone's representation theorem for Boolean algebras|1936|斯通|美|bool,haus,zorn|每个布尔代数都是某个空间里开闭集的代数。逻辑和拓扑原来是对偶的。||ac
+stce|斯通–切赫紧化|Stone–Čech compactification|1937|斯通、切赫|捷|tych,urys|给空间补上所有可能的“无穷远点”。||ac
+hilb0|希尔伯特–史密斯猜想|Hilbert–Smith conjecture|1941>~2026|希尔伯特、P.史密斯 > OpenAI 模型|机|h5xx,padi|能在流形上连续作用的紧群，一定是李群吗？三维 2013 年证明，OpenAI 2026 年 9 月的手稿称任意维都对。||
+naga|长田–斯米尔诺夫度量化定理|Nagata–Smirnov metrization theorem|1950|长田润一、斯米尔诺夫、宾|日|urys|完全回答了哪些拓扑空间能有距离，三人各自独立得出。||
+dowk|道克空间|Dowker space|1951>1971|道克 > M.鲁丁|美|urys,card|正常的空间乘上一条线段，会不会变得不正常？玛丽·鲁丁在沙发上想出了这个怪例子。||
+@ag
+bezo|贝祖定理|Bézout's theorem|1779|贝祖|法|anag,ftal|m 次曲线和 n 次曲线恰好相交 mn 次，前提是算上重数、复数点和无穷远点。|C\cdot D=mn|
+c27l|三次曲面上的 27 条直线|Cayley–Salmon theorem|1849|凯莱、萨蒙|英|bezo,proj|任何光滑的三次曲面，上面都恰好有 27 条直线，不多不少。||
+riro|黎曼–罗赫定理|Riemann–Roch theorem|1865|黎曼、罗赫|德|rsur,bezo|在曲面上允许几处发散，能有多少种函数？答案由洞的个数给出。|\ell(D)-\ell(K-D)=\deg D-g+1|
+schb|舒伯特演算|Schubert calculus|1879|舒伯特|德|bezo,proj|空间里碰到四条给定直线的直线有几条？两条。他敢算，希尔伯特把“算得对不对”列为第十五问题。||M
+null|希尔伯特零点定理|Hilbert's Nullstellensatz|1893|希尔伯特|德|hbas,ftal|代数里的理想，和几何里的图形，是一本词典的两面。|I(V(J))=\sqrt J|
+ital|代数曲面分类|Enriques–Kodaira classification|1914|恩里克斯、卡斯泰尔诺沃、小平邦彦|意|riro,c27l|意大利学派凭惊人的直觉把曲面分了类，严格的证明由小平邦彦等人后来补齐。||
+hodt|霍奇理论|Hodge theory|1941|霍奇|英|derh,rsur,lapl|每个洞都有一个最“平滑”的代表，而且能按复结构再细分。|H^k=\bigoplus_{p+q=k}H^{p,q}|
+zari|扎里斯基拓扑|Zariski topology|1944|扎里斯基|美|null,haus,noet|用多项式的零点来定义“闭集”，粗糙得出奇，却正好够用。||C
+kahl|小平嵌入与消没定理|Kodaira embedding theorem|1954|小平邦彦|美|hodt,cher,sseq|什么样的复流形能用多项式写出来？看有没有正的线丛。||
+riro2|希策布鲁赫–黎曼–罗赫定理|Hirzebruch–Riemann–Roch theorem|1954|希策布鲁赫|德|riro,cher,thom|把黎曼–罗赫推广到任意维，等式右边全是陈类。|\chi(X,E)=\int_X\operatorname{ch}(E)\operatorname{td}(X)|
+hsig|希策布鲁赫符号差定理|Hirzebruch signature theorem|1953|希策布鲁赫|美|sseq,cher|流形的一个整数不变量，可以由曲率类积分算出。米尔诺用它认出了怪球面。||
+shea|层|Coherent sheaf|1955|勒雷、塞尔|法|sseq,zari,oka0|系统地把局部的信息粘成整体。塞尔的 FAC 把它带进了代数几何。||C
+grrx|格罗滕迪克–黎曼–罗赫定理|Grothendieck–Riemann–Roch theorem|1957|格罗滕迪克|法|riro2,kzer|不再问一个空间，而问两个空间之间的映射。视角一换，定理反而更好证。||
+sche|概形|Scheme (mathematics)|1960|格罗滕迪克|法|shea,zari,idea,cate|每个交换环都是一个空间，整数也是。数论和几何从此说同一种语言。|\operatorname{Spec}\mathbb Z|C
+etal|平展上同调|Étale cohomology|1963|格罗滕迪克、M.阿廷|法|sche,hs90,coho|给有限域上的方程造出一套“洞”，专为攻下韦伊猜想。|H^i_{\text{ét}}(X,\mathbb Q_\ell)|C
+hiro|奇点消解|Resolution of singularities|1964|广中平祐|美|sche,noet|特征 0 时，任何带尖角、自交的图形，都是光滑图形的投影。原论文 218 页。||
+moti|动机|Motive (algebraic geometry)|1964|格罗滕迪克|法|etal,topo0|好几种上同调给出同样的答案，背后应该有一个共同的“动机”。这座建筑至今还没盖完。||C
+gitx|几何不变量论|Geometric invariant theory|1965|芒福德|美|sche,hbas|怎样把“所有曲线”本身变成一个几何空间，上面每一点就是一条曲线。||C
+resp|正特征奇点消解|Resolution of singularities in positive characteristic|1964>~2026|广中平祐 > 匿名 Lean 项目|机|hiro|广中的定理在特征 p 时还对吗？三维以下已知。2026 年 12 月出现一份匿名的 Lean 证明，只核对了一部分。||
+hodg|霍奇猜想|Hodge conjecture|1950>|霍奇||hodt,kahl|哪些洞是由多项式画出来的图形撑起来的？千禧年大奖难题。2025–2026 年有几类特殊情形宣布解决，一般情形仍未决。||
+stan0|标准猜想|Standard conjectures on algebraic cycles|1968>|格罗滕迪克||moti,etal,hodg|他为证明韦伊猜想的最后一步提出，德利涅绕开了它。它们本身仍未决，动机理论还等着它们。||
+jaco|雅可比猜想|Jacobian conjecture|1939>!2026|凯勒 > 阿尔珀格（借助 Claude）|机|bezo,dede,impl|雅可比行列式是非零常数的多项式映射，一定可逆吗？2026 年 7 月找到三维反例：上面这个映射的行列式恒为 −2，却把三个点映到同一点。本项目用计算机代数重新验算过。二维仍未决。|\begin{aligned}&\bigl(u^3z+y^2u(4{+}3xy),\\&\ y+3xu^2z+3xy^2(4{+}3xy),\\&\ 2x-3x^2y-x^3z\bigr),\ u=1{+}xy\end{aligned}|
+mori|极小模型纲领|Minimal model program|1982|森重文、BCHM|日|ital,hiro,kahl|给高维代数图形分类：不断地收缩和翻转，直到不能再简化。森重文做完了三维。||M
+kont|维腾猜想|Witten conjecture|1990>1992|维腾 > 孔采维奇|德|gitx,kdvx,feyn|两种二维量子引力的算法应该一致，于是曲线模空间上的积分，满足水波的方程。||
+hmsx|同调镜像对称猜想|Homological mirror symmetry|1994>|孔采维奇||mirr,deri,floe|两个样子完全不同的空间，一个的辛几何等于另一个的代数几何。许多情形已证，一般情形未决。||
+trop|热带几何|Tropical geometry|2005|米哈尔金|瑞|schb,lpro|把乘法换成加法、加法换成取最大，曲线就变成折线。数折线比数曲线容易得多。|x\oplus y=\max(x,y)|C

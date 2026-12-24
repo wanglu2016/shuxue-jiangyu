@@ -1,0 +1,48 @@
+@Algebra 代数 .40 .42 群、环、模的公共语言，加上多项式和同调代数。Mathlib 最大的国。
+Order=有序代数 Group=群的基础 Polynomial=多项式 Homology=同调代数 Module=模 Ring=环的基础 Lie=李代数 Algebra=代数结构 Category=代数范畴 BigOperators=求和与求积 Star=星代数 GroupWithZero=带零群 MvPolynomial=多元多项式 MonoidAlgebra=幺半群代数 CharP=特征 p Field=域的基础 GCDMonoid=最大公因子 Quaternion=四元数 DirectSum=直和 QuadraticAlgebra=二次代数 Notation=记号 ContinuedFractions=连分数 SkewMonoidAlgebra=斜幺半群代数 SkewPolynomial=斜多项式 Colimit=余极限 TrivSqZeroExt=平凡平方零扩张 Divisibility=整除
+@Analysis 分析 .80 .52 微积分、特殊函数、赋范空间、复分析、傅里叶分析。
+SpecialFunctions=特殊函数 Normed=赋范空间 Calculus=微积分 InnerProductSpace=内积空间 Convex=凸性 Complex=复分析 CStarAlgebra=C*-代数 Analytic=解析函数 Asymptotics=渐近估计 Distribution=分布 LocallyConvex=局部凸空间 BoxIntegral=盒积分 RCLike=实域与复域 Meromorphic=亚纯函数 Fourier=傅里叶分析 Real=实数分析 SpecificLimits=常用极限 Matrix=矩阵分析 Polynomial=多项式分析 ODE=常微分方程
+@Topology 拓扑 .72 .28 用“滤子”统一处理一切极限，是 Mathlib 最有特色的设计。
+Algebra=拓扑代数 MetricSpace=度量空间 Order=序拓扑 UniformSpace=一致空间 ContinuousMap=连续映射 Instances=具体空间 EMetricSpace=广义度量 Compactness=紧致性 Category=空间的范畴 Sets=开集与闭集 Constructions=构造 Separation=分离公理 Connected=连通性 Semicontinuity=半连续 Homotopy=同伦 Maps=映射 OpenPartialHomeomorph=局部同胚 Sheaves=层 FiberBundle=纤维丛 ContinuousOn=局部连续 Homeomorph=同胚 Inseparable=不可分点 VectorBundle=向量丛 Closure=闭包 Bornology=有界结构 NhdsWithin=邻域 CWComplex=CW 复形 Bases=拓扑基 Compactification=紧化 Covering=覆叠空间
+@Data 数据结构 .15 .50 自然数、集合、列表、有限集。早年几乎什么都放在这里，后来一块块划给了别的国。
+Set=集合 Finset=有限集 List=列表 Nat=自然数 Multiset=多重集 Fin=有限序数 Finsupp=有限支撑函数 Matrix=矩阵 Int=整数 Fintype=有限类型 EReal=扩充实数 DFinsupp=依值有限支撑 Seq=序列 Rat=有理数 ZMod=模 n 整数 Sym=对称幂 ENat=扩充自然数 PNat=正整数 Num=二进制数 Ordmap=平衡树 Vector=定长向量 Stream=流 Part=部分值 WSeq=弱序列 NNRat=非负有理数 Sum=和类型 Real=实数 Complex=复数 ENNReal=非负扩充实数 Polynomial=多项式（旧址） MvPolynomial=多元多项式（旧址）
+@RingTheory 环论 .47 .27 交换代数的主力，数论和代数几何都靠它。
+Ideal=理想 Polynomial=多项式环 Valuation=赋值 PowerSeries=幂级数 MvPowerSeries=多元幂级数 Localization=局部化 MvPolynomial=多元多项式环 DedekindDomain=戴德金整环 HahnSeries=哈恩级数 Spectrum=谱 WittVector=维特向量 GradedAlgebra=分次代数 TensorProduct=张量积 Extension=扩张 Coalgebra=余代数 FractionalIdeal=分式理想 IntegralClosure=整闭包 AdicCompletion=进完备化 RingHom=环同态 UniqueFactorizationDomain=唯一分解整环 Bialgebra=双代数 Flat=平坦性 Algebraic=代数元 AlgebraicIndependent=代数无关 Coprime=互素 RootsOfUnity=单位根 Congruence=同余 LocalRing=局部环 Finiteness=有限性 SimpleModule=单模 Smooth=光滑性 Jacobson=雅各布森环 AdjoinRoot=添根 Unramified=非分歧 KrullDimension=克鲁尔维数 LocalProperties=局部性质 Multiplicity=重数
+@CategoryTheory 范畴论 .50 .08 极限、层、三角范畴，为代数几何和同调代数打底。
+Limits=极限 Monoidal=幺半范畴 Sites=景与层 Abelian=阿贝尔范畴 Bicategory=双范畴 MorphismProperty=态射性质 Triangulated=三角范畴 Localization=局部化 Functor=函子 ObjectProperty=对象性质 Preadditive=预加性范畴 Subobject=子对象 Shift=平移 Adjunction=伴随 Presentable=可表现范畴 Comma=逗号范畴 Category=范畴基础 Generator=生成元 ComposableArrows=可复合箭头 SmallObject=小对象论证 Groupoid=群胚 Galois=伽罗瓦范畴
+@Order 序论 .30 .24 大小、上下界、格与滤子。拓扑和测度都站在它上面。
+Filter=滤子 Interval=区间 Hom=保序映射 SuccPred=前后继 Monotone=单调性 CompleteLattice=完备格 Category=序范畴 UpperLower=上集与下集 Bounds=界 BooleanAlgebra=布尔代数 ConditionallyCompleteLattice=条件完备格 Heyting=海廷代数 Partition=划分 KrullDimension=维数 WithBot=添底元 Cover=覆盖关系 RelIso=关系同构 Setoid=等价关系 SymmDiff=对称差 WellFoundedSet=良基集 RelSeries=关系链 Lattice=格 LiminfLimsup=上下极限 Atoms=原子 Preorder=预序 Fin=有限序
+@LinearAlgebra 线性代数 .54 .57 向量、矩阵、行列式、根系。
+Matrix=矩阵 AffineSpace=仿射空间 RootSystem=根系 TensorProduct=张量积 Dimension=维数 QuadraticForm=二次型 CliffordAlgebra=克利福德代数 LinearIndependent=线性无关 Span=张成 Basis=基 Finsupp=有限组合 Dual=对偶 BilinearForm=双线性型 Eigenspace=特征空间 Multilinear=多重线性 Prod=直积 SesquilinearForm=半双线性型 LinearPMap=部分线性映射 Alternating=交错映射 Projectivization=射影空间 Projection=投影
+@MeasureTheory 测度论 .91 .36 勒贝格积分、L^p 空间，概率论的地基。
+Measure=测度 Function=可测函数与 Lᵖ Integral=积分 VectorMeasure=向量测度 Constructions=构造 MeasurableSpace=可测空间 Group=群上的测度 OuterMeasure=外测度 Covering=覆盖定理
+@Combinatorics 组合 .13 .73 图、拟阵、加性组合。
+SimpleGraph=图论 Matroid=拟阵 Enumerative=计数 Additive=加性组合 Graph=多重图 SetFamily=集合族 Quiver=箭图
+@NumberTheory 数论 .29 .67 从素数到模形式，正在为费马大定理的形式化铺路。
+NumberField=数域 ModularForms=模形式 LSeries=L 级数 Padics=p 进数 ArithmeticFunction=算术函数 LegendreSymbol=勒让德符号 Height=高度 Real=无理性 RamificationInertia=分歧与惯性 Zsqrtd=二次整数环 Cyclotomic=分圆域 EllipticDivisibilitySequence=椭圆可除序列 Divisors=约数 FLT=费马大定理特例 Transcendental=超越数 Chebyshev=切比雪夫 Harmonic=调和数
+@Geometry 几何 .70 .46 流形与欧氏几何。
+Manifold=流形 Euclidean=欧氏几何 Convex=凸几何 RingedSpace=环化空间
+@GroupTheory 群论 .27 .45 置换、西罗定理、自由群、考克斯特群。
+Perm=置换 GroupAction=群作用 SpecificGroups=具体的群 FreeGroup=自由群 MonoidLocalization=幺半群局部化 OrderOfElement=元素的阶 Index=指数 Coxeter=考克斯特群 Congruence=同余 QuotientGroup=商群
+@Probability 概率 .90 .66 独立性、鞅、强大数律，中心极限定理近年才立起来。
+Kernel=概率核 Independence=独立性 Distributions=分布 Moments=矩 Process=随机过程 Martingale=鞅 ProbabilityMassFunction=离散分布
+@AlgebraicGeometry 代数几何 .60 .22 概形的定义，2020 年前后才在这里真正写对。
+EllipticCurve=椭圆曲线 Morphisms=态射 IdealSheaf=理想层 ProjectiveSpectrum=射影谱 Scheme=概形 Birational=双有理 AffineScheme=仿射概形
+@SetTheory 集合论 .24 .08 序数、基数、ZFC 的模型。
+Cardinal=基数 Ordinal=序数 ZFC=ZFC 模型
+@FieldTheory 域论 .38 .62 伽罗瓦理论。
+IntermediateField=中间域 RatFunc=有理函数域 Minpoly=极小多项式 Galois=伽罗瓦理论 PurelyInseparable=纯不可分扩张 Finite=有限域 Relrank=相对次数
+@AlgebraicTopology 代数拓扑 .68 .10 单纯集和模型范畴。
+SimplicialSet=单纯集 SimplexCategory=单纯形范畴 ModelCategory=模型范畴 DoldKan=多尔德–阚对应 SimplicialObject=单纯对象
+@Logic 逻辑 .12 .13 等价、函数、关系的基本性质。
+Equiv=等价 Function=函数 Relation=关系
+@Computability 可计算性 .10 .87 图灵机、自动机、停机问题。
+Primrec=原始递归 TuringMachine=图灵机 AkraBazzi=分治复杂度 Partrec=部分递归
+@RepresentationTheory 表示论 .45 .73 有限群的表示和群上同调。
+Homological=群上同调 Intertwining=缠结映射 Continuous=连续表示 Rep=表示的范畴
+@ModelTheory 模型论 .15 .28 一阶逻辑的语法和语义。
+Substructures=子结构 Semantics=语义 Arithmetic=算术
+@Dynamics 动力系统 .80 .77 不动点、遍历性、拓扑熵。
+TopologicalEntropy=拓扑熵 Ergodic=遍历性 Circle=圆周映射 PeriodicPts=周期点
+@InformationTheory 信息论 .70 .88 刚刚起步，最小的国之一。
+@Condensed 凝聚数学 .80 .08 肖尔策的新拓扑，定义已经立好。

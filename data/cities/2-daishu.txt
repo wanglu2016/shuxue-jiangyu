@@ -1,0 +1,90 @@
+@alg
+quad|二次方程|Quadratic equation|-1800|巴比伦书吏|巴||泥板上用“配方”的步骤解出二次方程，没有字母，也没有公式，只有算法。|x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}|M
+khwa|花拉子米代数|Al-jabr|820|花拉子米|伊|quad,elem|“代数”一词就来自他的书名，“算法”一词来自他的名字。他把方程分类，逐类给出解法和几何证明。||C
+khay|三次方程的几何解|Omar Khayyam's cubic|1070|奥马尔·海亚姆|伊|khwa,coni|写《鲁拜集》的诗人，用圆和抛物线的交点解出了三次方程。||M
+tian|天元术|Tian yuan shu|1248|李冶|中|fang|“立天元一为某某”，就是“设 x 为某某”。中国人独立造出了列方程的符号系统。||M
+siyu|四元术|Jade Mirror of the Four Unknowns|1303|朱世杰|中|tian,jiax|《四元玉鉴》用天、地、人、物四个未知数列方程组，再逐个消去。||M
+cubi|三次与四次方程求根公式|Solutions of a general cubic equation|1545|德尔费罗、塔尔塔利亚、卡尔达诺、费拉里|意|khwa,khay|塔尔塔利亚把公式写成诗告诉了卡尔达诺，叮嘱他保密；六年后公式印在了卡尔达诺的《大术》里。|x^3+px=q|M
+imag|虚数运算|Complex number|1572|邦贝利|意|cubi|解三次方程时，明明有实数根，途中却必须经过负数的平方根。他硬着头皮算下去，居然对了。|i^2=-1|C
+viet|符号代数与韦达定理|Vieta's formulas|1591|韦达|法|cubi,khwa|用字母代表已知数，从此可以一次解一类方程。根与系数的关系也写了出来。|x_1+x_2=-\tfrac ba,\quad x_1x_2=\tfrac ca|M
+ftal|代数基本定理|Fundamental theorem of algebra|1629>1799|吉拉尔 > 高斯|德|imag,viet|n 次方程恰有 n 个复数根。高斯一生给了四个证明，第一个按今天的标准还有缺口。||
+sturm|施图姆定理|Sturm's theorem|1829|施图姆|法|viet,gcdx|不解方程，也能数清某个区间里有几个实根。||
+aruf|阿贝尔–鲁菲尼定理|Abel–Ruffini theorem|1824|鲁菲尼、阿贝尔|北|cubi,lagr|五次方程没有求根公式。不是没找到，是不可能有。阿贝尔自费印了这篇论文，压缩到六页。||
+galo|伽罗瓦理论|Galois theory|1832|伽罗瓦|法|aruf,lagr|方程能不能用根式解，看它的根之间有怎样的对称。他二十岁决斗前夜还在改稿，1846 年才发表。|\mathrm{Gal}(L/K)|C
+quat|四元数|Quaternion|1843|哈密顿|英|imag|散步时灵光一现，把公式刻在都柏林的桥上。代价是放弃乘法交换律。|i^2=j^2=k^2=ijk=-1|C
+idea|理想|Ideal (ring theory)|1871|戴德金|德|kumm,fart|唯一分解在有些数里会失效；把“数”换成“理想”，唯一分解就回来了。||C
+frob|弗罗贝尼乌斯可除代数定理|Frobenius theorem (real division algebras)|1877|弗罗贝尼乌斯|德|quat,line|能做除法又满足结合律的“数”，只有实数、复数、四元数三种。||
+hbas|希尔伯特基定理|Hilbert's basis theorem|1890|希尔伯特|德|idea|任何多项式方程组，都等价于其中有限个。证明只说“存在”而不构造，据说当时有人说：这是神学。||
+invg|逆伽罗瓦问题|Inverse Galois problem|1892>|希尔伯特||galo|每个有限群，都是有理数上某个方程的对称群吗？||
+hs90|希尔伯特定理 90|Hilbert's Theorem 90|1897|希尔伯特|德|galo,kumm|循环扩张里范数为 1 的数，都写得成一个数和它的共轭之商。后来成了伽罗瓦上同调的第一块基石。||
+wedl|韦德伯恩小定理|Wedderburn's little theorem|1905|韦德伯恩|美|frob,idea|有限的可除环，乘法一定可以交换。||
+fiel|域论|Steinitz field theory|1910|施泰尼茨|德|galo,idea,acho|第一次抽象地研究域，并证明每个域都有代数闭包。||C ac
+noet|诺特环|Noetherian ring|1921|诺特|德|hbas,idea|抓住一个条件——理想的升链必停——就能统一处理数和多项式。现代抽象代数由此成形。|I_1\subseteq I_2\subseteq\cdots\subseteq I_n=I_{n+1}|C
+h17x|希尔伯特第十七问题|Hilbert's seventeenth problem|1900>1927|希尔伯特 > 阿廷|德|fiel|处处非负的多项式（或有理函数），一定能写成有理函数的平方和吗？能。||
+artw|阿廷–韦德伯恩定理|Artin–Wedderburn theorem|1927|韦德伯恩、阿廷|德|wedl,noet,matr|“好”的环拆到底，就是若干个矩阵环拼起来的。||
+krul|克鲁尔极大理想定理|Krull's theorem|1929|克鲁尔|德|noet,acho|每个环都有极大理想。它和选择公理完全等价。||AC=
+jacd|雅各布森稠密性定理|Jacobson density theorem|1945|雅各布森|美|artw|无穷维的情形下，单的环也“差不多”就是全体线性变换。||
+koth|克特猜想|Köthe conjecture|1930>~2026|克特 > 亚当切夫斯基、伯姆勒、马钦齐克|德|noet,jacd|两个左诣零理想之和还是诣零的吗？2026 年 9 月有人宣布了一族反例，并附有 Lean 证明，尚待审查。||M~
+unit|群环的单位猜想|Unit conjecture for group rings|1940>!2021|希格曼、卡普兰斯基 > 加达姆|德|artw,cayl|无挠群的群环里，可逆元都是“平凡”的吗？八十年后，加达姆用计算机找到一个反例，21 项。||
+zero|群环的零因子猜想|Kaplansky's conjectures|1940>~2026|希格曼、卡普兰斯基 > OpenAI 模型|机|unit,amen|无挠群的群环里，两个非零元素的乘积会不会是零？OpenAI 2026 年 9 月的手稿声称给出了反例。||
+grob|格罗布纳基|Gröbner basis|1965|布赫贝格尔|奥|hbas,gcdx,siyu|多元多项式的“辗转相除法”。今天的计算机代数软件靠它解方程组。||M
+quis|奎伦–苏斯林定理|Quillen–Suslin theorem|1955>1976|塞尔 > 奎伦、苏斯林|美|noet,shea,hkth|多项式环上的“局部平凡”，整体也平凡。||
+@grp
+lagr|拉格朗日定理（群论）|Lagrange's theorem (group theory)|1771|拉格朗日|德|cubi,viet|子群的大小一定整除整个群的大小。它藏在拉格朗日对方程根的排列的研究里，那时还没有“群”这个词。|\lvert H\rvert\,\big|\,\lvert G\rvert|
+cauc|柯西定理（群论）|Cauchy's theorem (group theory)|1845|柯西|法|lagr|素数 p 整除群的大小，群里就一定有 p 阶的元素。||
+cayl|抽象群与凯莱定理|Cayley's theorem|1854|凯莱|英|galo,cauc|每个群都可以看成某些东西的排列。群从此不再依附于方程。||C
+sylo|西罗定理|Sylow theorems|1872|西罗|北|cauc,cayl|给出有限群里素数幂子群的存在性和个数，是拆解有限群的第一把刀。||
+jorh|若尔当–赫尔德定理|Jordan–Hölder theorem|1889|若尔当、赫尔德|德|galo,cayl|每个有限群都由一串“单群”搭成，搭法可以不同，用的积木总是同一套。||
+crys|230 种空间群|Space group|1891|费奥多罗夫、熊夫利|俄|cayl,plat|晶体的对称方式不多不少 230 种，两人各自独立数了出来。||
+burn|伯恩赛德 pq 定理|Burnside's theorem|1904|伯恩赛德|英|char,sylo|只含两种素因子的群一定可解。证明用了群特征标，几十年后才有不用它的证明。|\lvert G\rvert=p^aq^b|
+nils|尼尔森–施赖埃尔定理|Nielsen–Schreier theorem|1927|尼尔森、施赖埃尔|德|cayl,fund|自由群的子群还是自由的。用覆盖空间来看，就是“图的覆盖还是图”。||ac
+amen|可均群|Amenable group|1929|冯·诺依曼|德|bata,lebm|能在上面公平地“取平均”的群。巴拿赫–塔斯基式的分球，正是因为旋转群里藏着不可均的群。||C
+coxe|考克斯特群|Coxeter group|1934|考克斯特|英|plat,cayl,kill|由镜面反射生成的群。万花筒、正多面体、李代数都归它管。|(s_is_j)^{m_{ij}}=1|C
+wopr|群的字问题|Word problem for groups|1911>1955|德恩 > 诺维科夫、布恩|俄|turi,nils|给几条化简规则，能不能判断两串字母代表同一个元素？一般做不到。||
+bupr|伯恩赛德问题|Burnside problem|1902>1968|伯恩赛德 > 诺维科夫、阿迪安|俄|nils,wopr|有限生成、每个元素乘若干次都回到原点的群，一定有限吗？不一定。||
+feit|费特–汤普森定理|Feit–Thompson theorem|1911>1963|伯恩赛德 > 费特、汤普森|美|burn,char,jorh|奇数阶的群都可解。证明 255 页，占了整期杂志；2012 年由计算机逐步验证。||
+tits|蒂茨择一定理|Tits alternative|1972|蒂茨|法|amen,lieg|矩阵群非此即彼：要么几乎可解，要么里面藏着自由群。||
+mcka|麦凯猜想|McKay conjecture|1972>2024|麦凯 > 马勒、施佩特、卡巴内斯等|德|cfsg,char,sylo|大群的某些信息，看它的一个小子群就够了。最后一类情形 2023 年宣布解决。||
+monr|魔群|Monster group|1973>1982|菲舍尔、格里斯 > 格里斯|美|sylo,leec|最大的散在单群，元素约 8×10⁵³ 个，比地球的原子还多出几千倍。格里斯徒手造出了它。|\lvert M\rvert\approx 8\times10^{53}|
+cfsg|有限单群分类|Classification of finite simple groups|1892>2004|赫尔德 > 约百位数学家，戈伦斯坦主持，阿施巴赫、史密斯补完|美|feit,monr,jorh,kill|有限群的全部“积木”：18 个无穷族，加上 26 个零散的。证明散在几百篇论文里，合计上万页。||
+moon|月光猜想|Monstrous moonshine|1979>1992|康威、诺顿 > 博切尔兹|英|monr,mofo,kacm|196884 = 196883 + 1：魔群的维数竟出现在数论的 j 函数里。解释它要用到弦论里的代数。|j(\tau)=q^{-1}+744+196884\,q+\cdots|
+vond|冯·诺依曼–戴猜想|Von Neumann conjecture|1957>!1980|戴 > 奥利尚斯基|俄|amen,bupr|不可均的群里一定藏着自由群吗？不一定。||
+grom|格罗莫夫多项式增长定理|Gromov's theorem on groups of polynomial growth|1981|格罗莫夫|法|tits,h5xx|从一点出发走 n 步，能到的地方只按多项式增长，这个群就几乎是幂零的。代数性质可以从远处看出来。||
+hypg|双曲群|Hyperbolic group|1987|格罗莫夫|法|hype,grom,wopr|把“群”当成几何空间来看：三角形都很瘦的那种群，字问题就能很快解决。||C
+thof|汤普森群 F 可均吗|Thompson's group F|1979>~2026|盖根 > OpenAI 模型|机|amen,vond|这个问题被人宣布解决过好几次，又都收回。OpenAI 2026 年 9 月的手稿称它不可均，附有 Lean 证明。||M~
+sofi|非索菲克群|Sofic group|1999>~2026|格罗莫夫、韦斯 > OpenAI 模型|机|amen,cemb|每个群都能用有限的置换来近似吗？OpenAI 2026 年 8 月宣布造出了一个不能的，尚待审查。||
+@lie
+lieg|李群与李代数|Lie group|1888|索菲斯·李|北|galo,erla|想为微分方程做一套伽罗瓦理论，于是研究连续的对称。|e^{X}e^{Y}=e^{X+Y+\frac12[X,Y]+\cdots}|C
+kill|单李代数分类|Classification of simple Lie algebras|1894|基灵、嘉当|德|lieg,jord|连续对称的“积木”：四个无穷系列，加上 G₂、F₄、E₆、E₇、E₈ 五个例外。|A_n,B_n,C_n,D_n;\ G_2,F_4,E_6,E_7,E_8|
+char|群特征标|Character theory|1896|弗罗贝尼乌斯|德|cayl,matr,dede|把群元素写成矩阵再取迹，一张小小的数表就几乎记住了整个群。|\chi(g)=\operatorname{tr}\rho(g)|C
+schu|舒尔引理|Schur's lemma|1905|舒尔|德|char|两个不可约表示之间，要么没有联系，要么就是同一个。表示论几乎每一步都用它。||
+hiwt|最高权定理|Theorem of the highest weight|1913|嘉当|法|kill,schu|李代数的不可约表示，由一个“最高权”完全决定。量子数就是它的影子。||
+weyl|外尔特征标公式|Weyl character formula|1925|外尔|瑞|hiwt,char|只用根和反射，直接写出每个表示的特征标。|\chi_\lambda=\frac{\sum_w\varepsilon(w)e^{w(\lambda+\rho)}}{\sum_w\varepsilon(w)e^{w\rho}}|
+pewe|彼得–外尔定理|Peter–Weyl theorem|1927|彼得、外尔|瑞|schu,frei,weyl|紧群上的傅里叶分析：任何函数都能拆成表示的矩阵系数。||
+haar|哈尔测度|Haar measure|1933|哈尔|匈|lebm,lieg|在群上总有一种平移不变的量长度的办法。||
+h5xx|希尔伯特第五问题|Hilbert's fifth problem|1900>1952|希尔伯特 > 格利森、蒙哥马利、齐平|美|haar,lieg,brou|只假设群运算连续，光滑性会自动出现吗？会。||
+bowe|博雷尔–韦伊–博特定理|Borel–Weil–Bott theorem|1957|博雷尔、韦伊、博特|美|hiwt,shea,hodt|李群的表示可以在旗流形的层上同调里找到。||
+hari|离散序列表示|Discrete series representation|1966|哈里什–钱德拉|美|pewe,spth|非紧李群上的调和分析，哈里什–钱德拉几乎独力建成。||
+kacm|卡茨–穆迪代数|Kac–Moody algebra|1968|卡茨、穆迪|俄|kill,coxe|把有限维李代数推到无穷维，后来在弦论和月光猜想里派上用场。||C
+marg|马古利斯超刚性|Superrigidity|1975|马古利斯|俄|most,ergo,tits|高秩的格子，表示几乎全由它所在的李群决定，没有商量的余地。||
+kalu|卡日丹–卢斯蒂格猜想|Kazhdan–Lusztig conjecture|1979>1981|卡日丹、卢斯蒂格 > 贝林森、伯恩斯坦、布里林斯基、柏原正树|法|coxe,hiwt,weil,deri|无穷维表示的特征标，藏在奇异空间的拓扑里。几何表示论由此开始。||
+quan|量子群|Quantum group|1985|德林费尔德、神保道夫|俄|kill,ybex|给李代数加一个形变参数 q。它从可解的物理模型里来，又通向纽结。||C
+zimm|齐默猜想|Zimmer's conjecture|1983>2017|齐默 > 布朗、费舍尔、乌尔塔多|美|marg,ratn|很大的对称群，没法在太小的空间上有意思地动起来。||
+ngoo|朗兰兹基本引理|Fundamental lemma (Langlands program)|1983>2008|朗兰兹、谢尔斯塔德 > 吴宝珠|法|lang,seltr,etal|名叫引理，却卡了整个纲领二十多年。吴宝珠用希钦纤维化证明了它，《时代》把它列入 2009 年十大科学发现。||
+geol|几何朗兰兹猜想|Geometric Langlands correspondence|1995>2024|贝林森、德林费尔德 > 盖茨戈里、拉斯金等九人|美|lang,inft,ngoo,kalu|把朗兰兹纲领搬到复曲面上的版本。2024 年由九人合作完成，五篇论文共约八百页。||
+@lin
+fang|方程术|Gaussian elimination|-50|《九章算术》|中||《九章算术》第八章用算筹摆出系数方阵，逐列消元，并给出正负数的加减法则。比高斯早了约一千八百年。||M
+dede|行列式|Determinant|1683|关孝和、莱布尼茨|日|fang,siyu|日本的关孝和与德国的莱布尼茨，几乎同年、互不知情地想到了它。|\det A=\sum_\sigma\operatorname{sgn}(\sigma)\prod_i a_{i\sigma(i)}|C
+cram|克莱姆法则|Cramer's rule|1750|克莱姆|瑞|dede|线性方程组的解，可以直接写成两个行列式之比。|x_i=\frac{\det A_i}{\det A}|M
+prax|主轴定理|Spectral theorem|1829|柯西|法|dede,cram|对称矩阵总能找到一组互相垂直的方向，在这些方向上它只做伸缩。|A=Q\Lambda Q^{\mathsf T}|
+line|向量空间|Vector space|1844|格拉斯曼|德|cram,anag|中学教师格拉斯曼写了《扩张论》，几乎没人看得懂。四十多年后皮亚诺给出今天的公理。||C
+sylv|惯性定理|Sylvester's law of inertia|1852|西尔维斯特|英|prax|二次型化成平方和，正项、负项各有几个，是不会变的。||
+matr|矩阵|Matrix (mathematics)|1858|凯莱|英|dede,quat|把一张数表当成一个“数”来加、来乘。|(AB)_{ij}=\sum_k a_{ik}b_{kj}|C
+cayh|凯莱–哈密顿定理|Cayley–Hamilton theorem|1858|凯莱、哈密顿|英|matr|每个矩阵都满足自己的特征方程。|p_A(A)=0|
+jord|若尔当标准形|Jordan normal form|1870|若尔当|法|matr,cayh|任何线性变换换个角度看，都差不多是对角的，最多旁边带几个 1。||
+svdx|奇异值分解|Singular value decomposition|1873|贝尔特拉米、若尔当|意|prax,matr|任何矩阵都是“转一下、拉一下、再转一下”。今天压缩图片、推荐电影都用它。|A=U\Sigma V^{\mathsf T}|
+hame|哈梅尔基|Hamel basis|1905|哈梅尔|德|line,acho|每个向量空间都有基。这句话和选择公理等价。||AC=
+perr|佩龙–弗罗贝尼乌斯定理|Perron–Frobenius theorem|1912|佩龙、弗罗贝尼乌斯|德|jord|正的矩阵有一个最大的特征值，对应的方向也全是正的。网页排名就靠它。||
+gers|格尔什戈林圆盘定理|Gershgorin circle theorem|1931|格尔什戈林|俄|jord,cauc2|不用算特征值，画几个圆就能圈住它们。||
+vdwp|范德瓦尔登积和式猜想|Van der Waerden's permanent conjecture|1926>1981|范德瓦尔登 > 叶戈雷切夫、法利克曼|俄|dede,perr|双随机矩阵的积和式，在所有元素相等时最小。|\operatorname{per}A\ge\frac{n!}{n^n}|
+horn|霍恩猜想|Horn's conjecture|1962>1999|霍恩 > 克利亚奇科、克努森、陶哲轩|美|prax,schb,weyl|两个对称矩阵相加，和的特征值能是什么？答案藏在几百年前的几何计数里。||

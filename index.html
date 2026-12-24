@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>数学疆域图</title>
+<meta name="description" content="一张会生长的数学地图：分支是国，定理是城，未解的猜想是海上的岛。从公元前 1800 年拉到 2026 年，看群岛怎样连成大陆。">
+<meta property="og:title" content="数学疆域图">
+<meta property="og:description" content="分支是国，定理是城，未解的猜想是海上的岛。拖动时间轴，看四千年的数学怎样连成大陆。">
+<meta property="og:image" content="https://wanglu2016.github.io/shuxue-jiangyu/assets/preview.jpg">
+<meta name="theme-color" content="#d3e8f2">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="assets/katex/katex.min.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div id="app">
+  <main id="stage">
+    <canvas id="map" aria-label="数学疆域图，可拖动、缩放、点选"></canvas>
+    <header id="plate"><h1>数学疆域图</h1><div id="year" aria-live="off"></div><div id="sum"></div></header>
+    <div id="zoom"><button id="zi" aria-label="放大">+</button><button id="zo" aria-label="缩小">−</button><button id="zf" aria-label="看全图">⤢</button></div>
+    <div id="tip" hidden></div>
+  </main>
+  <div id="key"><div id="layers" role="group" aria-label="图层"></div><div id="legend"></div></div>
+  <div id="bar"><button id="play" aria-label="播放"><svg viewBox="0 0 16 16"><path id="pi" d="M4 2l10 6-10 6z"/></svg></button><canvas id="track" tabindex="0" role="slider" aria-label="年份" aria-valuemin="-1800" aria-valuemax="2026"></canvas></div>
+  <aside id="panel">
+    <div id="find"><input id="q" type="search" placeholder="找定理、人物、分支" aria-label="搜索" autocomplete="off"><div id="sug" class="sug" hidden></div></div>
+    <nav role="tablist"><button data-tab="now" role="tab">此时</button><button data-tab="nat" role="tab">诸国</button><button data-tab="sea" role="tab">海上</button><button data-tab="way" role="tab">寻路</button><button data-tab="doc" role="tab">说明</button><a href="jiqi.html">机器图</a></nav>
+    <div id="body"></div>
+  </aside>
+</div>
+<script src="assets/geom.js"></script><script src="assets/data.js"></script><script src="assets/eras.js"></script><script src="assets/atlas.js"></script><script src="assets/paint.js"></script><script src="assets/katex/katex.min.js"></script><script src="assets/main.js"></script>
+</body>
+</html>

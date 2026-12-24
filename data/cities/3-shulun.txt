@@ -1,0 +1,101 @@
+@num
+trip|勾股数|Pythagorean triple|-1800|巴比伦书吏|巴||泥板“普林顿 322”上列着十五行勾股数，最大的一组是 12709、13500、18541。|a^2+b^2=c^2|
+irra|不可公度量|Irrational number|-450|毕达哥拉斯学派|希|pyth|正方形的对角线和边长，没有任何公共的尺度能同时量尽。传说泄密的希帕索斯被扔进了海里。|\sqrt2\notin\mathbb Q|
+gcdx|辗转相除法|Euclidean algorithm|-300|欧几里得|希||两千三百年前的算法，今天的加密软件每天还在运行。《九章算术》里叫“更相减损”。|\gcd(a,b)=\gcd(b,\,a\bmod b)|M
+eucl|素数有无穷多|Euclid's theorem|-300|欧几里得|希|gcdx|假如只有有限个，把它们乘起来加 1，就又冒出新的素因子。|N=p_1p_2\cdots p_n+1|
+perf0|完全数|Euclid–Euler theorem|-300|欧几里得、欧拉|希|eucl|等于自身真因子之和的数，如 6、28。偶的都来自梅森素数，这一半两千年后由欧拉补全。|2^{p-1}(2^p-1)|
+sieve|埃拉托斯特尼筛法|Sieve of Eratosthenes|-240|埃拉托斯特尼|希|eucl|划掉 2 的倍数、3 的倍数……剩下的就是素数。||M
+diop|丢番图方程|Diophantine equation|250|丢番图|希|trip,quad|《算术》收了一百多道求有理数解的题。费马就是在这本书的页边写下那句话的。||C
+crtx|孙子定理|Chinese remainder theorem|400|《孙子算经》、秦九韶|中|gcdx|“三三数之剩二，五五数之剩三，七七数之剩二，问物几何？”秦九韶 1247 年给出一般解法“大衍求一术”。|x\equiv a_i\pmod{m_i}|
+pell|佩尔方程|Pell's equation|1150|婆罗摩笏多、婆什迦罗第二|印|diop,irra|印度人的“循环法”能解出所有这类方程。x²−61y²=1 的最小解，x 有十位数。|x^2-ny^2=1|M
+cong|同余数问题|Congruent number|972>|阿拉伯手稿||trip,diop|哪些整数能是三边都为有理数的直角三角形的面积？一千多年的老题。答案系于伯奇–斯温纳顿-戴尔猜想：后者若最终确认，它也随之解决。||
+oddp|奇完全数|Odd perfect number|1638>|笛卡尔||perf0|有没有奇数的完全数？没人找到过，也没人能证明没有。若存在，它大于 10¹⁵⁰⁰。||
+flit|费马小定理|Fermat's little theorem|1640|费马|法|crtx,perf0|今天的素性检验和公钥密码都从它出发。|a^{p}\equiv a\pmod p|
+mers|梅森素数有无穷多吗|Mersenne prime|1644>|梅森||perf0,flit|形如 2ᵖ−1 的素数，至今只找到五十多个。||
+twos|费马平方和定理|Fermat's theorem on sums of two squares|1640>1749|费马 > 欧拉|德|flit,trip,diop|除以 4 余 1 的素数，都恰好是两个平方数的和。|p=x^2+y^2\iff p\equiv1\ (4)|
+eulp|欧拉定理|Euler's theorem|1763|欧拉|德|flit|把费马小定理从素数推广到所有整数。RSA 的原理就是它。|a^{\varphi(n)}\equiv1\pmod n|
+lamb0|π 是无理数|Proof that π is irrational|1761|兰伯特|德|irra,eulf|圆周率不是分数。||
+four4|四平方和定理|Lagrange's four-square theorem|1770|拉格朗日|德|twos,diop|每个自然数都是四个平方数之和。|n=a^2+b^2+c^2+d^2|
+wils|威尔逊定理|Wilson's theorem|1771|海什木、拉格朗日|德|flit|p 是素数，当且仅当 (p−1)!+1 能被 p 整除。海什木在约公元 1000 年已经知道。|(p-1)!\equiv-1\pmod p|
+eula|欧拉常数是无理数吗|Euler's constant|1734>|欧拉||base,irra|调和级数和对数之间的差，趋于 0.5772……它是不是分数，至今不知道。|\gamma=\lim\Bigl(\sum_{k\le n}\tfrac1k-\ln n\Bigr)|
+qrec|二次互反律|Quadratic reciprocity|1783>1796|欧拉、勒让德 > 高斯|德|flit,twos|高斯称它为“黄金定理”，先后给了八个证明。类域论和朗兰兹纲领，都是它的远房后代。|\left(\tfrac pq\right)\left(\tfrac qp\right)=(-1)^{\frac{p-1}2\frac{q-1}2}|
+fart|算术基本定理|Fundamental theorem of arithmetic|1801|高斯|德|eucl,gcdx|每个整数分解成素数的方式只有一种。人人都觉得显然，高斯第一个认真证明。||
+modu|同余理论|Modular arithmetic|1801|高斯|德|qrec,crtx|二十四岁的高斯出版《算术研究》，数论从零散的趣题变成一门学科。|a\equiv b\pmod m|C
+warg|华林问题|Hilbert–Waring theorem|1770>1909|华林 > 希尔伯特|德|four4|每个自然数都是 9 个立方数之和、19 个四次方数之和……对任何次数都有这样的个数。||
+liou|刘维尔数与超越数|Liouville number|1844|刘维尔|法|irra|造出第一个超越数：不是任何整系数方程的根。|\sum_{n\ge1}10^{-n!}|
+diru|狄利克雷单位定理|Dirichlet's unit theorem|1846|狄利克雷|德|pell,qfor|佩尔方程背后的结构，在一般数域里是什么样子。||
+kumm|理想数|Ideal number|1847|库默尔|德|modu,imag|为了攻费马大定理，发现唯一分解会失效，于是造出“理想数”补救。||C
+herm|e 是超越数|Transcendence of e|1873|埃尔米特|法|liou,eulf|第一个“天然”的数被证明是超越数。||
+lind|π 是超越数|Lindemann–Weierstrass theorem|1882|林德曼|德|herm|e^{iπ}=−1 加上这条定理，两千年的化圆为方问题就此了结。||
+hmin|闵可夫斯基凸体定理|Minkowski's theorem|1896|闵可夫斯基|瑞|diru,qfor|又大又对称的凸图形，里面必有整点。几何可以证明数论。||
+padi|p 进数|P-adic number|1897|亨泽尔|德|modu,kumm|换一种远近：两个数的差能被 p 的高次幂整除，就算靠得近。|\lvert p^n\rvert_p=p^{-n}|C
+clas|类数一问题|Stark–Heegner theorem|1801>1967|高斯 > 黑格纳、贝克、斯塔克|美|kumm,bake,mofo|唯一分解成立的虚二次域恰好 9 个。中学教师黑格纳 1952 年已经证出，十几年没人相信。|d=1,2,3,7,11,19,43,67,163|
+qfor|二次型理论|Binary quadratic form|1801|高斯|德|qrec,pell,twos|高斯在《算术研究》里给二次型定义了“乘法”，其实是一个群，比群的概念早了几十年。|ax^2+bxy+cy^2|C
+thue|图埃定理|Thue's theorem|1909|图埃|北|liou,diop|三次以上的齐次方程 F(x,y)=m，整数解只有有限个。|x^3-2y^3=1|
+clft|类域论|Class field theory|1920|希尔伯特、高木贞治|日|hs90,diru,idea,ldir|数域的交换扩张，完全由它内部的算术决定。高木在一战的隔绝中独自完成。||C
+artr|阿廷互反律|Artin reciprocity|1927|阿廷|德|clft,qrec|二次互反律的终极推广（交换情形）。||
+hasm|哈塞–闵可夫斯基定理|Hasse–Minkowski theorem|1923|闵可夫斯基、哈塞|德|padi,qfor,sylv|二次方程有有理数解，当且仅当在实数和每个 p 进数里都有解。||
+arti|阿廷原根猜想|Artin's conjecture on primitive roots|1927>~2026|阿廷 > OpenAI 模型|机|artr,pntx|2 是不是无穷多个素数的原根？1967 年在广义黎曼猜想下证明，OpenAI 2026 年 10 月的手稿称可以无条件证明。||
+litt|利特尔伍德猜想|Littlewood conjecture|1930>|利特尔伍德||thue,hmin|两个实数能不能同时被分数逼近得特别好？已知例外极少，但没能全部排除。||
+gels|盖尔丰德–施奈德定理|Gelfond–Schneider theorem|1900>1934|希尔伯特 > 盖尔丰德、施奈德|俄|lind,padi|2 的 √2 次方是超越数。希尔伯特以为它比黎曼猜想还难。|2^{\sqrt2}|
+coll|考拉兹猜想|Collatz conjecture|1937>|考拉兹||eucl|偶数减半，奇数乘 3 加 1，是不是总会回到 1？小学生听得懂，没人证得出。|n\mapsto n/2\ \text{或}\ 3n{+}1|
+duff|达芬–谢弗猜想|Duffin–Schaeffer theorem|1941>2019|达芬、谢弗 > 库库洛普洛斯、梅纳德|英|thue,lebm,bcan|几乎每个实数，在什么条件下能被指定的分数无穷次逼近？||
+erst|埃尔德什–施特劳斯猜想|Erdős–Straus conjecture|1948>|埃尔德什、施特劳斯||diop|4/n 总能写成三个单位分数的和吗？古埃及人就爱用单位分数。|\frac4n=\frac1x+\frac1y+\frac1z|
+roth|罗特定理|Thue–Siegel–Roth theorem|1955|罗特|英|thue|无理的代数数，用分数逼近时不会好过平方级。|\left|\alpha-\tfrac pq\right|>\frac{c}{q^{2+\varepsilon}}|
+bake|贝克定理|Baker's theorem|1966|贝克|英|gels|许多方程不仅解有限，还能算出解最大不超过多少。||
+subs|子空间定理|Subspace theorem|1972|W.施密特|美|roth|罗特定理的高维版本，用处极广。||
+cata|卡塔兰猜想|Mihăilescu's theorem|1844>2002|卡塔兰 > 米哈伊列斯库|德|bake,kumm,iwas|8 和 9 是唯一一对相邻的乘方数。|3^2-2^3=1|
+aper|阿佩里定理|Apéry's theorem|1978|阿佩里|法|base,herm|ζ(3) 是无理数。报告时台下多半不信，拿计算器一验，对的。|\zeta(3)=\sum\frac1{n^3}\notin\mathbb Q|
+scha|沙努埃尔猜想|Schanuel's conjecture|1966>~2026|沙努埃尔 > OpenAI 模型|机|bake,lind,abcx|关于 e 和 π 的几乎一切超越性问题，都会从它推出。OpenAI 2026 年 12 月的手稿声称证明，Lean 证明通过了外部核对。||M~
+beal|比尔猜想|Beal's conjecture|1993>~2026|比尔 > OpenAI 模型|机|flth,abcx|银行家比尔悬赏百万美元：三个乘方相加，底数必有公因子。OpenAI 2026 年 12 月 14 日的手稿声称证明，附有 Lean 证明。|A^x+B^y=C^z,\ x,y,z>2|M~
+@ana
+eupr|欧拉乘积|Euler product|1737|欧拉|俄|base,eucl|对全体整数求和，等于对全体素数求积。素数从此可以用分析来研究。|\sum_{n}\frac1{n^s}=\prod_p\frac1{1-p^{-s}}|
+gold|哥德巴赫猜想|Goldbach's conjecture|1742>|哥德巴赫、欧拉||eucl|大于 2 的偶数都是两个素数之和。已验证到 4×10¹⁸，证明还没有。|2n=p+q|
+ldir|狄利克雷定理（算术级数）|Dirichlet's theorem on arithmetic progressions|1837|狄利克雷|德|eupr,modu,four|首项与公差互素的等差数列里，有无穷多个素数。为此他引入了 L 函数。|L(s,\chi)=\sum\frac{\chi(n)}{n^s}|
+twin|孪生素数猜想|Twin prime conjecture|1849>|德波利尼亚克||eucl|像 11 和 13 这样只差 2 的素数，有无穷多对吗？||
+cheb|伯特兰–切比雪夫定理|Bertrand's postulate|1845>1852|伯特兰 > 切比雪夫|俄|eucl,stir|n 和 2n 之间总有素数。||
+zeta|黎曼 ζ 函数|Riemann zeta function|1859|黎曼|德|eupr,riem,gamm|黎曼只写过这一篇数论论文，八页。素数的分布被它零点的位置所控制。|\zeta(s)=\sum_{n\ge1}n^{-s}|C
+rhyp|黎曼猜想|Riemann hypothesis|1859>~2026|黎曼 > 阿尔珀格（借助 Claude）|机|zeta,pntx|ζ 函数的非平凡零点全在实部 1/2 的直线上。2026 年 11 月 20 日公布了约 1740 万行的 Lean 证明；次日 Lean 官方与 Mathlib 联合认证，多人用独立内核复核通过。至今没有人能读完整的论文，克雷研究所仍列为未决。|\zeta(s)=0\Rightarrow\operatorname{Re}s=\tfrac12|M~
+pntx|素数定理|Prime number theorem|1792>1896|高斯、勒让德 > 阿达马、德拉瓦莱·普桑|法|zeta,resi,cheb|x 附近每 ln x 个数里约有一个素数。十五岁的高斯从素数表里猜到，一百年后才证明。|\pi(x)\sim\frac{x}{\ln x}|
+grhx|广义黎曼猜想|Generalized Riemann hypothesis|1884>~2026|皮尔茨 > 阿尔珀格（借助 Claude）、OpenAI 模型|机|ldir,rhyp|把黎曼猜想推广到狄利克雷 L 函数。与黎曼猜想同时公布，同样附有经复核的 Lean 证明；OpenAI 12 月又公布了数域上的推广。||M~
+merc|梅滕斯猜想|Mertens conjecture|1885>!1985|斯蒂尔杰斯、梅滕斯 > 奥德里兹科、特里尔|美|zeta,pntx|它若成立就能推出黎曼猜想，算到几十亿都对。结果它是错的。算例再多也不是证明。|\lvert M(n)\rvert<\sqrt n\ ?|
+nsqu|n²+1 型素数|Landau's problems|1912>|朗道||ldir|有没有无穷多个素数，恰好比平方数多 1？一百多年没有实质进展。|n^2+1|
+circ|圆法|Hardy–Littlewood circle method|1918|哈代、拉马努金、利特尔伍德|英|four,pntx,parti|把加法问题变成单位圆上的积分。先算出了整数拆分的渐近公式，后来用于哥德巴赫和华林问题。|p(n)\sim\frac{1}{4n\sqrt3}e^{\pi\sqrt{2n/3}}|M
+heck|赫克 L 函数|Hecke L-function|1918|赫克|德|ldir,mofo,idea|L 函数和模形式被连到一起，互相翻译。||C
+brun|布朗筛法|Brun's theorem|1919|布朗|北|sieve,twin0|孪生素数的倒数加起来是有限的，哪怕它们有无穷多对。筛法从此能证明定理。||
+vino|三素数定理|Vinogradov's theorem|1937|维诺格拉多夫|俄|circ,warg|充分大的奇数都是三个素数之和。||
+self|塞尔伯格筛|Selberg sieve|1947|塞尔伯格|美|brun|换一套可以优化的权重，筛得更干净。||M
+elem2|素数定理的初等证明|Elementary proof of the prime number theorem|1949|塞尔伯格、埃尔德什|美|pntx,cheb|不用复分析也能证明素数定理。两人为署名闹翻。||
+seltr|塞尔伯格迹公式|Selberg trace formula|1956|塞尔伯格|美|zeta,hype,spth|曲面上的振动频率和它的闭合路径，用一个等式连起来。||
+bovi|邦别里–维诺格拉多夫定理|Bombieri–Vinogradov theorem|1965|邦别里、A.维诺格拉多夫|意|self,ldir|平均来看，素数在等差数列里的分布好得就像广义黎曼猜想成立一样。||
+chen|陈氏定理|Chen's theorem|1973|陈景润|中|self,bovi,gold0|大偶数可以写成一个素数加上一个素因子不超过两个的数，即“1+2”。1966 年宣布，1973 年发表详细证明。|2n=p+P_2|
+mont|零点的对关联|Montgomery's pair correlation conjecture|1973>|蒙哥马利||zeta,wign|ζ 函数零点的间隔，和重原子核能级的间隔服从同一规律。茶歇时戴森一眼认了出来。||
+gree|格林–陶定理|Green–Tao theorem|2004|格林、陶哲轩|美|szem,self|素数里有任意长的等差数列。||
+helf|弱哥德巴赫猜想|Goldbach's weak conjecture|1742>2013|哥德巴赫 > 赫尔夫戈特|法|vino|大于 5 的奇数都是三个素数之和。证明已被普遍接受，完整的书稿仍在出版途中。||
+zhan|素数间的有界间隔|Bounded gaps between primes|2013|张益唐|美|bovi,self,weil|有无穷多对素数，相差不超过七千万。他此前在大学做讲师多年，默默无闻。如今的上限是 246。|\liminf(p_{n+1}-p_n)<7\times10^7|
+vmvt|维诺格拉多夫均值猜想|Vinogradov's mean-value theorem|1935>2015|维诺格拉多夫 > 伍利、布尔甘、德米特、古斯|美|vino,deco|最后一步来自调和分析的“解耦”，一个看起来毫不相干的领域。||
+@ari
+mofo|模形式|Modular form|1877|雅可比、戴德金、克莱因|德|ellf,hype0|一类对称得过分的函数。有人说算术有五种基本运算：加、减、乘、除、模形式。|f\!\left(\tfrac{az+b}{cz+d}\right)=(cz+d)^kf(z)|C
+more|莫德尔–韦伊定理|Mordell–Weil theorem|1922|莫德尔、韦伊|英|ellf,diop,diru|椭圆曲线上的有理点无论多少，都能从有限个点出发，用“加法”生成出来。|E(\mathbb Q)\cong\mathbb Z^r\oplus T|
+hass|哈塞定理|Hasse's theorem on elliptic curves|1933|哈塞|德|more,padi|有限域上椭圆曲线的点数，离 p+1 不超过 2√p。这是“小号的黎曼猜想”。|\lvert\#E(\mathbb F_p)-p-1\rvert\le2\sqrt p|
+ramt|拉马努金 τ 猜想|Ramanujan–Petersson conjecture|1916>1974|拉马努金 > 德利涅|法|mofo,weil|拉马努金凭直觉写下的不等式，等了 58 年，等来了代数几何的全部机器。|\lvert\tau(p)\rvert\le2p^{11/2}|
+weil|韦伊猜想|Weil conjectures|1949>1974|韦伊 > 德沃克、格罗滕迪克、德利涅|法|hass,etal,lefs,riro|方程在有限域上有多少解，竟由它在复数上的“洞”决定。为证明它，代数几何被重建了一遍。||
+iwas|岩泽理论|Iwasawa theory|1959|岩泽健吉|日|clft,padi,kumm|不看一个数域，看一整座无限高的数域塔，规律反而出来了。||C
+serr|佐藤–泰特猜想|Sato–Tate conjecture|1960>2011|佐藤干夫、泰特 > 泰勒、哈里斯、巴尼特–兰姆、杰拉蒂等|美|hass,shta,lang|椭圆曲线点数的误差，按一条漂亮的正弦平方曲线分布。|\tfrac2\pi\sin^2\theta\,d\theta|
+tate|泰特猜想|Tate conjecture|1963>|泰特||etal,weil,hodg0|有限域上的“霍奇猜想”：哪些上同调类真的来自几何图形？2026 年有除子情形的声明。||
+bsdx|伯奇–斯温纳顿-戴尔猜想|Birch and Swinnerton-Dyer conjecture|1965>~2026|伯奇、斯温纳顿-戴尔 > OpenAI 模型|机|more,shta,grza,koly|椭圆曲线有多少有理点，看它的 L 函数在 1 处压得多低。OpenAI 于 2026 年 12 月 19 日公布秩的部分的证明，附 Lean，外部核对通过，尚无同行评审。|\operatorname{rank}E(\mathbb Q)=\operatorname{ord}_{s=1}L(E,s)|M~
+lang|朗兰兹纲领|Langlands program|1967|朗兰兹|美|artr,heck,hari,hass|写给韦伊的一封 17 页手写信，猜想数论的对称和分析的对称是一回事。信上说：如果您觉得没用，手边总有废纸篓。||C
+shta|模性定理（谷山–志村）|Modularity theorem|1955>2001|谷山丰、志村五郎 > 怀尔斯、泰勒、布勒伊、康拉德、戴蒙德|美|mofo,hass,etal|有理数上的每条椭圆曲线，背后都有一个模形式。谷山提出它三年后自杀，时年 31 岁。||
+iwmc|岩泽主猜想|Main conjecture of Iwasawa theory|1969>1984|岩泽健吉 > 梅热、怀尔斯|美|iwas,mofo|代数造出来的 p 进 L 函数和分析造出来的，是同一个。||
+mazu|梅热挠定理|Mazur's torsion theorem|1977|梅热|美|more,sche|有理数上的椭圆曲线，有限阶点只有 15 种可能的结构。||
+mord|莫德尔猜想|Faltings's theorem|1922>1983|莫德尔 > 法尔廷斯|德|more,weil,sche,moti|方程所画的曲面有两个以上的洞，有理解就只有有限个。洞的个数决定了解的多少。||
+abcx|abc 猜想|Abc conjecture|1985>~2026|厄斯特勒、马瑟 > 阿尔珀格（借助 Claude）、OpenAI 模型|机|mord,flth|a+b=c 时，三个数不可能都由很小的素数堆成。望月新一 2012 年的证明未获普遍接受；2026 年 12 月出现两份带 Lean 的新证明，外部核对通过，尚无同行评审。|c<K_\varepsilon\operatorname{rad}(abc)^{1+\varepsilon}|M~
+grza|格罗斯–扎吉尔公式|Gross–Zagier theorem|1986|格罗斯、扎吉尔|美|mofo,more,clas|L 函数的导数，等于椭圆曲线上一个具体的点的高度。||
+ribe|里贝定理|Ribet's theorem|1986|弗雷、塞尔、里贝|美|mofo,mazu|若费马大定理有反例，就会造出一条不可能是模的椭圆曲线。于是只要证明谷山–志村就行了。||
+smod|塞尔模性猜想|Serre's modularity conjecture|1987>2009|塞尔 > 哈雷、温滕贝格|法|shta,ribe|二维的伽罗瓦表示，都来自模形式。||
+koly|欧拉系|Euler system|1989|柯利瓦金|俄|grza,iwmc|把无穷多个数域里的点串成一套，去卡住解的个数。||M
+flth|费马大定理|Fermat's Last Theorem|1637>1995|费马 > 怀尔斯、泰勒|美|shta0,ribe,iwmc,diop|“我有一个美妙的证明，可惜页边太窄写不下。”怀尔斯在阁楼里独自干了七年，公布后发现漏洞，又补了一年。|x^n+y^n\ne z^n\quad(n>2)|
+lafg|函数域上的朗兰兹对应|Lafforgue's theorem|2002|L.拉福格|法|lang,sche,weil|在函数域上，朗兰兹纲领对所有 GLₙ 成立。前后花了七年。||
+bhar|有理点的平均秩|Average rank of elliptic curves|2010|巴尔加瓦、尚卡尔|美|more,qfor,hmin|椭圆曲线的秩平均不超过 1.5（后来降到 0.885）。用的是高斯二次型的远亲。||
+perf|状似完备空间|Perfectoid space|2011|肖尔策|德|padi,sche,etal|让特征 0 和特征 p 的世界互相“倾斜”过去。作者当时 24 岁。|X\rightsquigarrow X^\flat|C
+aoco|安德烈–奥尔特猜想|André–Oort conjecture|1989>2021|安德烈、奥尔特 > 皮拉、尚卡尔、齐默尔曼|加|omin,mofo,hodt,lang|特殊点密集的地方，本身必是特殊的。最后一击靠的是逻辑学家的 o-极小几何。||

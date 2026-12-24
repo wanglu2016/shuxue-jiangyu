@@ -1,0 +1,97 @@
+@cs
+anal0|分析机与第一个程序|Analytical engine|1843|巴贝奇、阿达·洛夫莱斯|英|gcdx|阿达为一台没造出来的机器，写了计算伯努利数的程序。||C
+lamb|λ 演算|Lambda calculus|1932|丘奇|美|freg|万物皆函数。编程语言的一半祖先在这里。|(\lambda x.\,M)N\to M[x{:=}N]|C
+deci|判定问题|Entscheidungsproblem|1928>1936|希尔伯特、阿克曼 > 丘奇、图灵|英|hilp,lamb,turi|有没有机械的办法，判断任何命题是否成立？没有。||
+turi|图灵机与停机问题|Halting problem|1936|图灵|英|ginc,cdia,freg|为了回答“什么叫计算”，他想象了一台纸带机器。顺便说明有些事永远算不出来。||C
+rice|赖斯定理|Rice's theorem|1953|赖斯|美|turi|程序的任何“行为”性质都没法自动判定。所以杀毒软件不可能完美。||
+klee|自动机与正则语言|Kleene's theorem|1956|麦卡洛克、皮茨、克莱尼|美|turi,bool|只有有限记忆的机器能认出什么？正则表达式就是答案。||
+chom|乔姆斯基谱系|Chomsky hierarchy|1956|乔姆斯基|美|klee|语法分四层，一层比一层强。编译器靠它读懂代码。||C
+bbea|忙碌海狸 BB(5)|Busy beaver|1962>2024|拉多 > bbchallenge 协作组|法|turi,mlib|五个状态的图灵机，停下来之前最多走多少步？一群业余爱好者合作，用 Coq 验证了答案。|47\,176\,870|
+comx|计算复杂性|Computational complexity theory|1965|哈特马尼斯、斯特恩斯、埃德蒙兹|美|turi|不只问算不算得出，还问要多久。多项式时间就算“快”。|\mathsf{TIME}(n)\subsetneq\mathsf{TIME}(n^2)|C
+stra|施特拉森算法|Strassen algorithm|1969|施特拉森|德|matr,comx|矩阵乘法不需要 n³ 步。他本想证明不可能更快，却找到了更快的。|n^{\log_27}\approx n^{2.81}|M
+omeg|矩阵乘法指数|Matrix multiplication exponent|1969>~2026|施特拉森 > OpenAI 模型|机|stra|最快到底能多快？多数人猜 ω=2。OpenAI 2026 年 11 月的手稿称准确答案是 9/4，附有 Lean 证明。|\omega\stackrel?=\tfrac94|M~
+cook|库克–列文定理|Cook–Levin theorem|1971|库克、列文|加|comx,bool|只要能快速解数独一类的问题，就能快速解几乎一切难题。||
+karp|21 个 NP 完全问题|Karp's 21 NP-complete problems|1972|卡普|美|cook,hall|排课、装箱、旅行商……看起来毫不相干的难题，原来是同一个。||
+pnpx|P 与 NP 问题|P versus NP problem|1971>|库克、列文||cook,karp|容易检验的答案，是不是也容易找到？千禧年大奖难题。2026 年有几个相邻问题的声明，这个问题本身仍未决。|\mathsf P\stackrel?=\mathsf{NP}|
+vpvn|VP 与 VNP|VP versus VNP|1979>~2026|瓦利安特 > OpenAI 模型、Claude|机|cook,dede,vdwp|P 与 NP 的代数版本：积和式真的比行列式难吗？2026 年 11 月，两家公司同一天声称证明了两者不同，附有 Lean 证明。||M~
+ipps|IP = PSPACE|IP (complexity)|1990|沙米尔|以|comx,zkpx|允许提问和抛硬币，凡人就能检验全能者的话。||
+pcpx|PCP 定理|PCP theorem|1992|阿罗拉、萨夫拉、伦德、莫特瓦尼、苏丹、塞盖迪|美|ipps,cook,rsco|任何证明都能改写成一种格式：随机抽看几处，就知道对不对。||
+senx|灵敏度猜想|Sensitivity theorem|1992>2019|尼桑、塞盖迪 > 黄皓|美|bool,prax,comx|困扰计算机科学三十年，证明只有两页，核心是一个矩阵的特征值。||
+quco|量子计算机|Quantum computing|1985|费曼、多伊奇|英|turi,qmfo|用叠加态来计算。||C
+shor|舒尔算法|Shor's algorithm|1994|舒尔|美|quco,fftx,rsax|量子计算机能很快分解大数。真造出来的那天，今天的很多密码都要作废。||M
+prim|素性判定在 P 中|AKS primality test|2002|阿格拉瓦尔、卡亚勒、萨克塞纳|印|flit,comx,sieve|老师带着两个本科毕业生，给出又快又确定的素数检验。||
+ethx|指数时间假设|Exponential time hypothesis|1999>~2026|因帕利亚佐、帕图里 > OpenAI 模型、Claude|机|cook,karp|3-SAT 非得花指数时间不可吗？2026 年 10 月，两家公司同一天宣布它不成立，专家仍在审查。||M~
+uniq|唯一博弈猜想|Unique games conjecture|2002>~2026|霍特 > OpenAI 模型|机|pcpx,maxc|许多近似算法是不是已经最优，都系于它。2026 年 9 月的手稿声称证明，附有 Lean 证明。||M~
+giso|图同构的拟多项式算法|Graph isomorphism problem|2015|巴拜|美|cfsg,comx,brid|两张图是不是同一张？几乎能快速判断。证明动用了有限单群分类。|n^{(\log n)^{O(1)}}|
+mips|MIP* = RE|MIP* = RE|2020|季铮锋、纳塔拉詹、维迪克、赖特、袁|美|ipps,bell,turi|两个共享量子纠缠的证明者，竟能让人相信停机问题的答案。||
+multi|n log n 整数乘法|Schönhage–Strassen algorithm|1971>2019|舍恩哈格、施特拉森 > 哈维、范德霍芬|澳|fftx,kara|两个大数相乘，最快大约要 n log n 步。2026 年有手稿称还能再快一点点。|O(n\log n)|
+kara|卡拉楚巴乘法|Karatsuba algorithm|1960|卡拉楚巴|俄|gcdx|柯尔莫哥洛夫猜乘法非要 n² 步不可，23 岁的学生一周后推翻了它。|n^{\log_23}\approx n^{1.58}|M
+@inf
+alki|频率分析|Frequency analysis|850|铿迪|伊||数一数密文里哪个符号最多，就能破译。最早的密码分析，也是最早的统计推断。||M
+enig|破译恩尼格玛|Cryptanalysis of the Enigma|1932|雷耶夫斯基|波|cayl,alki|波兰数学家用置换群还原了德军密码机的接线，图灵后来接过了这项工作。||
+nyqs|采样定理|Nyquist–Shannon sampling theorem|1949|奈奎斯特、科捷利尼科夫、香农|美|four|频率有限的信号，每秒取够样本就能完全还原。CD 每秒取 44100 次，道理在此。|f_s\ge2B|
+shan|香农信息论|A Mathematical Theory of Communication|1948|香农|美|bool,gibb,mark|信息可以度量，噪声里也能几乎无差错地通信。32 岁的一篇论文，开创一门学科。|H=-\sum p_i\log_2p_i|
+otps|完善保密性|Information-theoretic security|1949|香农|美|shan,baye|真正破不了的密码只有一种：密钥和消息一样长，而且只用一次。||
+hamm|汉明码|Hamming code|1950|汉明|美|shan,line,modu|周末机器出错没人管，他一气之下让机器自己改错。||M
+huff|霍夫曼编码|Huffman coding|1952|霍夫曼|美|shan|学期论文代替考试，学生写出了比老师更好的压缩方法。||M
+rsco|里德–所罗门码|Reed–Solomon error correction|1960|里德、所罗门|美|hamm,intp,galo|光盘划伤了还能听，二维码缺一角还能扫。||M
+ldpc|低密度校验码|Low-density parity-check code|1962|加拉格尔|美|hamm,prob|超前了三十多年，被遗忘后又被重新发现，如今在 Wi-Fi 和 5G 里。||M
+kolc|柯尔莫哥洛夫复杂性|Kolmogorov complexity|1965|所罗门诺夫、柯尔莫哥洛夫、蔡廷|俄|turi,shan|一串东西有多复杂？看最短的程序有多长。随机就是没法压缩。||C
+leec|利奇格|Leech lattice|1967|利奇、康威|英|hamm,hmin,coxe|从纠错码里长出来的 24 维晶格，每个球碰着 196560 个邻居。魔群从它身上长出来。|196560|
+dhke|公钥密码|Diffie–Hellman key exchange|1976|迪菲、赫尔曼、默克尔|美|flit,comx,cycl0|两个素不相识的人，在大庭广众之下商量出一个秘密。|g^{ab}|M
+rsax|RSA 加密|RSA (cryptosystem)|1977|李维斯特、沙米尔、阿德尔曼|美|dhke,eulp,crtx|哈代曾为数论没有用处而自豪。|c\equiv m^e\pmod n|M
+lziv|LZ 压缩|LZ77 and LZ78|1977|伦佩尔、齐夫|以|huff|不用事先知道文字的规律，边读边学。ZIP、PNG、GIF 都用它的后代。||M
+lova|香农容量与洛瓦斯数|Lovász number|1979|洛瓦斯|匈|shan,prax,stro|五边形的容量难住了香农，答案是根号五。|\Theta(C_5)=\sqrt5|
+zkpx|零知识证明|Zero-knowledge proof|1985|戈德瓦瑟、米卡利、拉科夫|美|dhke,comx|让你相信我知道答案，又不透露答案的任何信息。||C
+eccx|椭圆曲线密码|Elliptic-curve cryptography|1985|科布利茨、米勒|美|dhke,more,hass|密钥短得多，同样安全。手机上每次扫码支付，都在椭圆曲线上做加法。||M
+qecc|量子纠错码|Quantum error correction|1995|舒尔、斯特恩|美|hamm,quco|量子态不能复制，却仍然可以纠错。||M
+lwex|格密码与 LWE|Learning with errors|2005|雷格夫|以|hmin,rsax,shor|给线性方程组加一点噪声，就没人解得出，据信量子计算机也不行。新一代标准建在它上面，近来正受到更严格的审视。|b=As+e|M
+csen|压缩感知|Compressed sensing|2006|坎德斯、龙伯格、陶哲轩、多诺霍|美|nyqs,lass,unce,wign|信号稀疏时，不必采那么多样。核磁共振因此快了好几倍。||M
+pola|极化码|Polar code|2008|阿里坎|土|shan,mart|第一个被证明能达到香农极限的实用编码，用在 5G 控制信道里。||M
+fhex|全同态加密|Homomorphic encryption|2009|金特里|美|lwex|不解密，也能在密文上计算。戴着手套在锁着的箱子里做首饰。||M
+@cmp
+ybcx|巴比伦开方|Methods of computing square roots|-1800|巴比伦书吏|巴||泥板 YBC 7289 上刻着正方形的对角线：根号二精确到百万分之一。|x\leftarrow\tfrac12\left(x+\tfrac ax\right)|M
+zero0|位值制与零|Positional notation|628|婆罗摩笏多|印||零不只是空位，它是一个能加能减的数。这套数字经阿拉伯传遍世界。||C
+liuz|刘焯内插法|Quadratic interpolation|600|刘焯|中||为了算准太阳的位置，编《皇极历》时用了二次内插，比牛顿的公式早一千年。||M
+qinj|秦九韶算法|Horner's method|1247|贾宪、秦九韶|中|jiax,fang|“正负开方术”：逐层提取公因子来求高次多项式的值和根。霍纳 1819 年重新发现。|(\cdots(a_nx+a_{n-1})x+\cdots)x+a_0|M
+logs|对数|Logarithm|1614|纳皮尔|英|trig|把乘法变成加法。拉普拉斯说，它让天文学家的寿命延长了一倍。|\log(ab)=\log a+\log b|M
+newm|牛顿法|Newton's method|1669|牛顿|英|anag,ybcx,viet|沿着切线往下滑，几步就到根。|x_{n+1}=x_n-\frac{f(x_n)}{f'(x_n)}|M
+intp|插值多项式|Lagrange polynomial|1795|牛顿、拉格朗日|法|liuz,viet|过 n 个点，恰有一条 n−1 次的曲线。||M
+eulm|欧拉法|Euler method|1768|欧拉|俄|ftca|沿着斜率走一小步，再走一小步。所有的天气预报都是它的后代。|y_{n+1}=y_n+hf(x_n,y_n)|M
+gauq|高斯求积|Gaussian quadrature|1814|高斯|德|intp,ftca|挑对了位置，n 个点就能准确积分 2n−1 次多项式。||M
+rkut|龙格–库塔法|Runge–Kutta methods|1901|龙格、库塔|德|eulm,tayl|每走一步先试探几次，精度大增。登月的轨道就这样算。||M
+cflx|CFL 条件|Courant–Friedrichs–Lewy condition|1928|柯朗、弗里德里希斯、卢伊|德|wave,eulm|时间步子迈得比波跑得还远，计算就会爆炸。||
+finx|有限元法|Finite element method|1943|柯朗、冯康等|美|eula0,diri,sobo|把大楼切成小块，每块上用简单函数。冯康在六十年代独立建立了理论。||M
+mont1|蒙特卡罗方法|Monte Carlo method|1946|乌拉姆、冯·诺依曼|美|slln|乌拉姆养病时玩纸牌，心想与其算胜率，不如多玩几把。||M
+erro|舍入误差分析|Numerical analysis|1947|冯·诺依曼、图灵、威尔金森|美|fang,turi|计算机每一步都有一点错，最后的答案还可信吗？||C
+conj|共轭梯度法|Conjugate gradient method|1952|赫斯滕斯、施蒂费尔|瑞|leas,prax|解几百万个未知数的方程组，不必动用整个矩阵。||M
+mcmc|马尔可夫链蒙特卡罗|Metropolis–Hastings algorithm|1953|N.梅特罗波利斯、罗森布卢特夫妇、特勒夫妇|美|mont1,mark,gibb|走一条精心设计的随机路，走久了，停在哪里的频率就是你想要的概率。||M
+laxe|拉克斯等价定理|Lax equivalence theorem|1956|拉克斯|美|cflx,unib|相容又稳定，就一定收敛。||
+qral|QR 算法|QR algorithm|1961|弗朗西斯、库布拉诺夫斯卡娅|英|jord,prax|今天所有软件算特征值，用的都是它。弗朗西斯几十年后才知道自己出了名。||M
+fftx|快速傅里叶变换|Fast Fourier transform|1965|高斯、库利、图基|美|four,modu|高斯 1805 年就会，用拉丁文写在笔记里。手机、雷达、医学影像都离不开它。|O(n^2)\to O(n\log n)|M
+fmmx|快速多极算法|Fast multipole method|1987|格林加德、罗赫林|美|lapl,fftx|远处的一群星，可以当成一颗来算。||M
+@opt
+lagm|拉格朗日乘数法|Lagrange multiplier|1788|拉格朗日|法|eula0,ftca|带着约束求最大值：目标的梯度，和约束的梯度要对齐。|\nabla f=\lambda\nabla g|M
+mong|蒙日搬土问题|Transportation theory|1781|蒙日|法|ftca|一堆土要填一个坑，怎样搬最省力？||
+zerg|策梅洛定理（博弈论）|Zermelo's theorem (game theory)|1913|策梅洛|德|acho|国际象棋要么白方必胜，要么黑方必胜，要么必和。只是没人知道是哪一种。||
+mini|极小极大定理|Minimax theorem|1928|冯·诺依曼|德|brou0,line|零和游戏里，双方都有一套最稳的随机策略。||
+spra|斯普拉格–格伦迪定理|Sprague–Grundy theorem|1935|斯普拉格、格伦迪|德|zerg|一大类轮流走的公平游戏，说到底都是取石子。||
+lpro|线性规划|Linear programming|1939|康托罗维奇、丹齐格|俄|line,lagm|为胶合板厂排机器而发明。丹齐格 1947 年给出单纯形法。|\max c^{\mathsf T}x,\ Ax\le b|M
+dual|线性规划对偶定理|Dual linear program|1947|冯·诺依曼、盖尔、库恩、塔克|美|lpro,mini|每个最大化问题背后，都站着一个答案相同的最小化问题。||
+nasd|纳什均衡|Nash equilibrium|1950|纳什|美|mini,brou|人人都不想单方面改主意的局面总是存在。一页纸的论文，后来得了诺贝尔奖。||
+arro|阿罗不可能定理|Arrow's impossibility theorem|1950|阿罗|美|mini0,bool|三个以上的选项时，没有一种排序投票法能同时满足几条看似起码的公平。||
+kktx|KKT 条件|Karush–Kuhn–Tucker conditions|1951|卡鲁什、库恩、塔克|美|lagm,lpro|约束是不等式时，乘数法该怎么改。||
+sgdx|随机逼近|Stochastic gradient descent|1951|罗宾斯、门罗|美|newm,slln|每次只看一点点数据，走一小步，照样能走到谷底。||M
+dynp|动态规划|Dynamic programming|1953|贝尔曼|美|eula0,mark|大问题的最优解里，藏着小问题的最优解。名字是为了让讨厌数学的部长挑不出毛病。||M
+shap|沙普利值|Shapley value|1953|沙普利|美|nasd,jiax|合伙挣的钱，怎样分才公平？满足几条公理的分法只有一种。||
+dijk|最短路径算法|Dijkstra's algorithm|1956|戴克斯特拉|荷|brid|在咖啡馆的露台上，二十分钟想出来，没用纸笔。导航天天在用。||M
+mfmc|最大流最小割定理|Max-flow min-cut theorem|1956|福特、富尔克森|美|dual,menge0|一个管网最多能流多少，取决于最窄的那一圈。最初的数据是苏联铁路。||
+pont0|庞特里亚金最大值原理|Pontryagin's maximum principle|1956|庞特里亚金|俄|hamj,lagm|火箭怎样飞最省燃料。最优的操作常常是要么全开，要么全关。||
+hirs|赫希猜想|Hirsch conjecture|1957>!2010|赫希 > 桑托斯|西|lpro|多面体上任意两个顶点，走不了几步就到吗？43 维有反例。||
+kalm|卡尔曼滤波|Kalman filter|1960|卡尔曼|美|leas,mark,dynp|一边猜一边改。阿波罗飞船靠它找到月球。||M
+gale|稳定匹配|Gale–Shapley algorithm|1962|盖尔、沙普利|美|hall|男生依次求婚，女生先留着最好的，最后没有人想私奔。医院分配实习生就用它。||M
+conv|凸分析|Convex analysis|1970|芬切尔、洛克菲勒|美|kktx,hahb,krei|优化问题的分水岭不在线性与非线性，而在凸与非凸。||C
+chri|克里斯托菲德斯算法|Christofides algorithm|1976|克里斯托菲德斯|英|karp,tutt|旅行商问题，保证不超过最优的 1.5 倍。这个纪录 2020 年才被打破一点点。|\tfrac32|M
+intr|内点法|Interior-point method|1984|哈奇扬、卡马卡|美|lpro,newm,comx|不沿着边走，从里面穿过去。椭球法先证明了线性规划可以很快。||M
+maxc|最大割的近似算法|Goemans–Williamson algorithm|1995|戈曼斯、威廉森|美|intr,prax,karp|放到高维球面上，再随便切一刀，就有最优解的 87.8%。|0.878|M
+stlp|斯梅尔第九问题|Strongly polynomial linear programming|1998>~2026|斯梅尔 > OpenAI 模型|机|intr,hirs|解线性规划的步数，能不能只和问题的规模有关？2026 年 11 月的手稿称可以，附有 Lean 证明。||M~

@@ -1,0 +1,73 @@
+@log
+syll|三段论|Syllogism|-350|亚里士多德|希||第一次把“推理对不对”和“说的是什么”分开：只看句子的形式，就能判断结论成不成立。||C
+bool|布尔代数|Boolean algebra|1847|布尔|英|syll,viet|把“且、或、非”当成加减乘一样来算。推理第一次变成了代数。|x\wedge(y\vee z)=(x\wedge y)\vee(x\wedge z)|C
+freg|谓词逻辑|Predicate logic|1879|弗雷格|德|bool,syll|《概念文字》引入量词“所有”和“存在”，现代数学的每一句话都可以用它写出来。|\forall x\,\exists y\;P(x,y)|C
+pean|皮亚诺公理|Peano axioms|1889|皮亚诺|意|freg,real|五条公理定下自然数，核心是数学归纳法。戴德金一年前已得到等价的表述。|P(0)\wedge\forall n\,(P(n)\to P(n{+}1))\Rightarrow\forall n\,P(n)|C
+russ|罗素悖论|Russell's paradox|1901|罗素|英|freg,cdia|“所有不属于自己的集合”组成的集合，属不属于自己？怎么答都矛盾，朴素集合论因此倒塌。|R=\{x: x\notin x\}|
+prin|数学原理|Principia Mathematica|1910|怀特海、罗素|英|russ,pean|想把全部数学从逻辑里一步步推出来，写了三大卷。证明 1+1=2 用了几百页的准备。||C
+lowe|勒文海姆–斯科伦定理|Löwenheim–Skolem theorem|1920|勒文海姆、斯科伦|北|freg,cdia|一组一阶公理只要有无限的模型，就有各种大小的无限模型。连“不可数”的理论也有可数的模型。||ac
+hilp|希尔伯特计划|Hilbert's program|1921|希尔伯特|德|prin,hilg|希望用有限的、可靠的手段证明整个数学没有矛盾。十年后哥德尔说明原来的目标做不到。||C
+gcom|哥德尔完备性定理|Gödel's completeness theorem|1929|哥德尔|奥|freg,lowe|一阶逻辑里，凡是在所有模型中都对的，就一定证得出来。“真”和“可证”在这里重合。|\Gamma\models\varphi\iff\Gamma\vdash\varphi|
+comp|紧致性定理|Compactness theorem|1930|哥德尔、马尔采夫|奥|gcom|一组无穷多的要求，只要任意有限条能同时满足，全部就能同时满足。||ac
+ginc|哥德尔不完备定理|Gödel's incompleteness theorem|1931|哥德尔|奥|prin,pean,hilp,cdia|够强又不矛盾的公理系统里，总有说得出、却既证不了也否不掉的话；它也证不了自己不矛盾。|T\nvdash G_T,\quad T\nvdash\neg G_T|
+tars|塔斯基真不可定义定理|Tarski's undefinability theorem|1933|塔斯基|波|ginc|算术语言自己说不清“哪些算术句子是真的”。要谈真，得站到更高一层的语言里。||
+cute|切消定理|Cut-elimination theorem|1934|根岑|德|freg,hilp|证明里绕道借用的中间引理，原则上都能去掉，换成只用结论自身成分的直接证明。||
+gent|根岑一致性证明|Gentzen's consistency proof|1936|根岑|德|cute,ginc,ordi|算术没有矛盾，前提是承认一段到 ε₀ 的超限归纳。哥德尔的墙没有倒，但量出了墙的高度。|\varepsilon_0=\omega^{\omega^{\omega^{\cdots}}}|
+good|古德斯坦定理|Goodstein's theorem|1944|古德斯坦|英|ordi,gent|一种增长快得吓人的数列，最后一定降到 0。1982 年证明：光靠皮亚诺算术证不出它。||
+seid|实数的可判定性|Tarski–Seidenberg theorem|1948|塔斯基|美|sturm,freg|关于实数加法、乘法和大小的任何一阶问题，都有机械步骤能判断对错。整数却不行。||
+losx|沃希超积定理|Łoś's theorem|1955|沃希|波|comp,zorn|把许多结构“取平均”得到新结构：一句话在新结构里成立，当且仅当它在“几乎所有”原结构里成立。||ac
+crai|克雷格插值定理|Craig's interpolation theorem|1957|克雷格|美|cute|若 A 推出 B，中间必有一句只用两者共同词汇的话把它们连起来。||
+nsta|非标准分析|Nonstandard analysis|1961|鲁滨逊|美|comp,losx,ftca|莱布尼茨的“无穷小”被逻辑救活了：实数可以扩充出真正的无穷小量，微积分照样严格。||C
+morl|莫雷范畴性定理|Morley's categoricity theorem|1965|莫雷|美|lowe,fiel|一个理论若在某个不可数的大小上只有一种模型，就在所有不可数的大小上都只有一种。||
+vaug|沃特猜想|Vaught conjecture|1961>|沃特||lowe,card|一个可数理论的可数模型有多少种？猜想只有两种可能：至多可数种，或者连续统那么多。2026 年有人给出无穷长语句版本的反例（待审），原来的一阶版本仍然开着。||
+h10x|希尔伯特第十问题|Matiyasevich's theorem|1900>1970|希尔伯特 > 戴维斯、普特南、J.鲁滨逊、马季亚谢维奇|俄|turi,fibo,pell,crtx|有没有一个通用办法，判断任意整系数方程有没有整数解？答案是没有。||
+howa|柯里–霍华德对应|Curry–Howard correspondence|1969|柯里、霍华德|美|lamb,cute|命题就是类型，证明就是程序。证明助手（如 Lean）检查证明，等于给程序做类型检查。|\text{proof}:\text{proposition}\;\simeq\;\text{term}:\text{type}|C
+pari|帕里斯–哈林顿定理|Paris–Harrington theorem|1977|帕里斯、哈林顿|英|rams,ginc|把有限拉姆齐定理稍微加强一点，皮亚诺算术就证不出来了。第一个“自然”的不完备例子。||
+shel|分类理论|Shelah's classification theory|1978|谢拉|以|morl|给所有一阶理论排队：哪些理论的模型能说清楚结构，哪些注定混乱。||C
+omin|o-极小结构|O-minimal structure|1986|范登德里斯、皮莱、斯坦霍恩|美|seid|一类“不会出怪物”的几何：线上能定义的集合都只是有限个点和区间。后来用它攻下了安德烈–奥尔特猜想。||C
+univ|单值公理|Univalence axiom|2009|沃沃茨基|美|howa,mode,hgrp|等价的东西就是相等的东西。以此为基础的同伦类型论，想给数学换一个更适合机器检查的地基。|(A=B)\simeq(A\simeq B)|C
+mlib|Lean 数学库 Mathlib|Mathlib|2017|德莫拉、布扎德、卡内罗等数百人|美|howa,univ|一座由志愿者共建、每一步都由计算机检查的数学图书馆。本项目的第二张图画的就是它。||C
+@set
+unco|实数不可数|Uncountability of the continuum|1874|康托尔|德|real|实数比自然数“多”：不管怎么排队，总有实数排不进去。无穷第一次有了大小之分。|\lvert\mathbb N\rvert<\lvert\mathbb R\rvert|
+ordi|序数|Ordinal number|1883|康托尔|德|unco|把“第几个”数到无穷之后：ω 之后是 ω+1，还有 ω·2、ω²……永远数不完。|\omega,\ \omega+1,\ \dots,\ \omega^\omega,\ \dots|C
+cdia|康托尔定理|Cantor's theorem|1891|康托尔|德|unco|任何集合的子集都比元素多。用的是对角线法，它后来又证明了停机问题和不完备定理。|\lvert X\rvert<\lvert\mathcal P(X)\rvert|
+card|基数算术|Cardinal number|1895|康托尔|德|cdia,ordi|给无穷大也编上号：ℵ₀、ℵ₁、ℵ₂……||C
+csbx|康托尔–伯恩斯坦定理|Cantor–Bernstein–Schroeder theorem|1897|康托尔、伯恩斯坦|德|card|A 能塞进 B，B 也能塞进 A，那两者一样多。|\lvert A\rvert\le\lvert B\rvert\le\lvert A\rvert\Rightarrow\lvert A\rvert=\lvert B\rvert|
+acho|选择公理|Axiom of choice|1904|策梅洛|德|card|从无穷多个非空集合里各挑一个元素，总是办得到——哪怕说不出怎么挑。它看似显然，却能推出惊人的结论。|\forall i\,(A_i\ne\varnothing)\Rightarrow\prod_i A_i\ne\varnothing|C AC=
+well|良序定理|Well-ordering theorem|1904|策梅洛|德|acho,ordi|任何集合都能排成一队，使每个子集都有排头的。实数也能，但没有人能写出这个排法。||AC=
+part|划分原理问题|Partition principle|1902>~2026|B.列维 > OpenAI 模型|机|acho,csbx|“把一个集合分成若干块，块数不会超过元素数”，它推不推得出选择公理？这是集合论最老的悬案。OpenAI 2026 年 9 月的手稿声称：推不出。||
+zfcx|策梅洛–弗兰克尔公理|Zermelo–Fraenkel set theory|1922|策梅洛、弗兰克尔、斯科伦|德|russ,acho,freg|绕开罗素悖论的一套公理。今天几乎全部数学，追到底都立在这块地基上。||C
+bata|巴拿赫–塔斯基定理|Banach–Tarski paradox|1924|巴拿赫、塔斯基|波|acho,vita,quat|一个球切成五块，只转动和平移，就能拼成两个和原来一样大的球。这些“块”没有体积可言。||ac
+inac|不可达基数|Inaccessible cardinal|1930|谢尔宾斯基、塔斯基、策梅洛|波|zfcx,card|大到从下面怎么也够不着的无穷。它存不存在，ZFC 自己证不出。||C
+zorn|佐恩引理|Zorn's lemma|1935|库拉托夫斯基、佐恩|德|acho,well|选择公理最顺手的说法：只要每条链都有上界，就一定有极大元。代数里处处用它。||AC=
+gode|可构成集宇宙|Gödel's constructible universe|1938|哥德尔|美|zfcx,ginc|只收“说得清楚”的集合，造出一个宇宙 L；在里面选择公理和连续统假设都成立，所以它们不会带来新的矛盾。|V=L|
+chyp|连续统假设|Independence of the continuum hypothesis|1878>1963|康托尔 > 哥德尔、科恩|美|gode,forc,card|自然数和实数之间，有没有中间大小的无穷？结果是：用现有的公理既证不出，也否不掉。|2^{\aleph_0}=\aleph_1\,?|
+forc|力迫法|Forcing|1963|科恩|美|zfcx,lowe,gode|像给数域添一个新根那样，给集合宇宙添一个新集合。它成了证明“证不出来”的标准工具。||M
+adet|决定性公理|Axiom of determinacy|1962|梅切尔斯基、斯坦因豪斯|波|zfcx,zerg|规定所有无穷长的双人游戏都有必胜的一方。它和选择公理互相矛盾，却让实数集合都变得规矩。||C
+solo|索洛维模型|Solovay model|1970|索洛维|美|forc,inac,lebm|不用选择公理的话，完全可以让每个实数集合都有长度。不可测的怪集合，是选择公理带来的。||
+susl|苏斯林问题|Suslin's problem|1920>1971|苏斯林 > 耶赫、滕嫩鲍姆、索洛维、延森|美|forc,gode,card|能不能换一种说法来刻画实数轴？和连续统假设一样，现有公理决定不了。||
+desc|描述集合论|Descriptive set theory|1917|苏斯林、卢津|俄|lebm,unco|勒贝格书里的一个小错引出的学科：专门研究“写得出来”的实数集合有多规矩。||C
+bode|博雷尔决定性定理|Borel determinacy theorem|1975|马丁|美|desc,adet,zerg|写得出来的（博雷尔）无穷游戏，必有一方有必胜法。证明必须用到非常高的无穷。||
+pdet|射影决定性|Projective determinacy|1985|马丁、斯蒂尔、武丁|美|bode,inac|承认足够大的大基数，更复杂的一大类集合也都变得规矩。大基数居然管得到普通的实数。||
+pcfx|谢拉的 ℵ_ω 上界|PCF theory|1989|谢拉|以|card,forc|若每个 2 的 ℵₙ 次方都小于 ℵ_ω，那么 2 的 ℵ_ω 次方小于 ℵ_{ω₄}。为什么是 4？至今没人说得清。|2^{\aleph_\omega}<\aleph_{\omega_4}|
+ptte|p = t 定理|Cardinal characteristics p = t|2012|马利亚里斯、谢拉|美|shel,forc,card|两种不同定义的“中间无穷”，争论了五十多年，结果证明一样大。证明从模型论绕了过来。|\mathfrak p=\mathfrak t|
+@cat
+hsyz|希尔伯特合冲定理|Hilbert's syzygy theorem|1890|希尔伯特|德|hbas|关系之间还有关系，关系的关系之间还有关系——但追不了太多层就会停下来。同调代数从这里萌芽。||
+cate|范畴|Category theory|1945|艾伦伯格、麦克莱恩|美|coho,noet|不看东西内部，只看东西之间的箭头。原本为了说清什么叫“自然的”，后来成了全数学的通用语。|A\xrightarrow{f}B\xrightarrow{g}C|C
+yone|米田引理|Yoneda lemma|1954|米田信夫|日|cate|一个对象完全由它和别人的全部关系决定。|\mathrm{Nat}(\mathrm{Hom}(A,-),F)\cong F(A)|
+homa|同调代数|Homological algebra|1956|嘉当、艾伦伯格|法|cate,hsyz,sseq|把拓扑里“数洞”的办法变成纯代数，用到群、环、李代数上。|\mathrm{Ext}^n(A,B),\ \mathrm{Tor}_n(A,B)|C
+abel|阿贝尔范畴|Abelian category|1957|格罗滕迪克|法|homa,shea,cate|“东北论文”证明：模和层的同调是同一件事。||C
+kzer|K₀ 群|Grothendieck group|1957|格罗滕迪克|法|abel,shea|把所有向量丛按加法“记账”成一个群。K 理论的起点。||C
+adjo|伴随函子|Adjoint functors|1958|卡恩|美|cate,yone|两个方向相反的过程互为最佳近似。自由群、张量积、补全都是它的例子。|\mathrm{Hom}(FX,Y)\cong\mathrm{Hom}(X,GY)|C
+deri|导出范畴|Derived category|1963|韦迪尔、格罗滕迪克|法|abel,homa|不再只记同调的结果，而是把整个计算过程留下来当对象。||C
+topo|意象|Topos|1963|格罗滕迪克|法|shea,adjo,etal|把“空间”推广成“空间上的层的世界”。每个意象都像一个可以做数学的小宇宙。||C
+mitc|米切尔嵌入定理|Mitchell's embedding theorem|1964|弗雷德、米切尔|美|abel|抽象的阿贝尔范畴里追图证明时，可以放心地当成在模里追元素。||
+mode|模型范畴|Model category|1967|奎伦|美|homa,hgrp,adjo|同伦论的公理化：只要有三类合适的箭头，就能在任何地方谈“形变”。||C
+mona|贝克单子性定理|Beck's monadicity theorem|1967|贝克|美|adjo|什么时候一类对象正好是“带运算的集合”？给出了一个可以检验的条件。||
+lawv|劳维尔不动点定理|Lawvere's fixed-point theorem|1969|劳维尔|美|cate,cdia,ginc|康托尔、罗素、哥德尔、图灵的论证，原来是同一个论证。||
+hkth|高阶 K 理论|Algebraic K-theory|1973|奎伦|美|kzer,mode,topk|用同伦论定义环的所有高阶 K 群。它们藏着数论的深层信息，至今整数环的都没全算完。|K_n(R)=\pi_n(BGL(R)^+)|C
+miln|米尔诺猜想|Milnor conjecture (K-theory)|1970>1996|米尔诺 > 沃沃茨基|美|hkth,moti,hs90|域的 K 理论模 2 之后，正好就是伽罗瓦上同调。为此沃沃茨基在代数几何里建起了同伦论。|K^M_n(k)/2\cong H^n(k,\mathbb Z/2)|
+bkat|布洛赫–加藤猜想|Norm residue isomorphism theorem|1980>2011|布洛赫、加藤和也 > 罗斯特、沃沃茨基、韦伯尔|美|miln|把米尔诺猜想里的 2 换成任意素数，也对。||
+inft|∞-范畴|Higher category theory|2009|博德曼、福格特、茹瓦亚尔、卢里|美|mode,topo,deri|箭头之间有箭头，再往上还有箭头，无穷无尽。《高阶意象论》让它成了好用的工具。||C
+cond|凝聚数学|Condensed mathematics|2019|克劳森、肖尔策|德|topo,perf,abel|换掉“拓扑空间”这个百年老概念，让带拓扑的代数也能好好做同调。||C
+ltex|液体张量实验|Liquid Tensor Experiment|2022|肖尔策、科默兰等|德|cond,mlib|肖尔策对自己一个证明没有十足把握，请 Lean 社区来验。一年半后，计算机确认它是对的。||
